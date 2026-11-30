@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand book | Swing Shift Web</title>
+<meta name="description" content="The Swing Shift Web brand: the idea, voice, logo, color, type and the liner-notes details that make it ours.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/schibsted-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../design-system/tokens.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+.logo-stage { border-radius: var(--radius-card); padding: clamp(1.5rem, 1rem + 3vw, 3.5rem); display: grid; place-items: start; }
+.logo-stage.dark { background: var(--midnight); }
+.logo-stage.light { background: var(--paper); border: 1px solid var(--rule); }
+.logo-stage img { width: min(100%, 34rem); }
+.marks { display: flex; flex-wrap: wrap; gap: var(--space-5); align-items: end; }
+.marks figure { margin: 0; display: grid; gap: var(--space-2); font-size: var(--text-small); color: var(--ink-2); }
+.clear { position: relative; display: inline-block; outline: 1px dashed var(--ink-2); outline-offset: 0; padding: 2.4rem; background: var(--paper); border-radius: 4px; }
+.clear img { width: 18rem; }
+.quote { font-family: var(--font-serif); font-style: italic; font-size: clamp(2.75rem, 1.7rem + 3.6vw, 4.75rem); line-height: 1.02; letter-spacing: -0.02em; max-width: 14ch; }
+.notes { margin: 0; display: grid; }
+.notes > div { display: grid; grid-template-columns: minmax(10rem, 16rem) minmax(0, 1fr); gap: var(--space-2) var(--space-6); padding-block: var(--space-5); border-top: 1px solid var(--rule); }
+.notes > div:last-child { border-bottom: 1px solid var(--rule); }
+.notes dt { font-family: var(--font-serif); font-size: var(--text-h3); line-height: 1.1; }
+.notes dd { margin: 0; max-width: 60ch; }
+@media (max-width: 640px) { .notes > div { grid-template-columns: 1fr; } }
+.sig { font-size: var(--text-small); line-height: 1.5; border: 1px solid var(--rule); border-radius: var(--radius-card); background: var(--paper); padding: var(--space-5); display: grid; grid-template-columns: auto 1fr; gap: var(--space-4); align-items: center; max-width: 30rem; }
+.sig img { width: 56px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/brand/logo-dark-compact.svg" alt="Swing Shift Web" width="560" height="112"></a>
+    <nav aria-label="Concept">
+      <ul>
+        <li><a href="../">Overview</a></li>
+        <li><a href="./" aria-current="page">Brand book</a></li>
+        <li><a href="../design-system/">Design system</a></li>
+        <li><a href="https://github.com/CyberJean98/swingshiftweb">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-head">
+    <div class="wrap stack">
+      <h1>Brand book</h1>
+      <p class="lede">What Swing Shift Web stands for, how it talks, and how the logo, color and type hold together. Use it for the website, proposals, social profiles and anything else with the name on it.</p>
+    </div>
+  </div>
+
+  <section class="ref-section" aria-labelledby="idea">
+    <div class="wrap two-col">
+      <div class="stack-lg">
+        <h2 id="idea">The idea</h2>
+        <p class="quote">Websites that keep time.</p>
+      </div>
+      <div class="stack">
+        <p>Swing Shift Web builds reliable, fast and honest websites for Worcester small businesses, unlike the website-builder templates everyone has already seen.</p>
+        <p>The brand reads like the liner notes on the back of a great record. Every site is listed honestly, credited properly and built to last. The name comes from the late shift: work done with care after hours, by someone who shows up.</p>
+        <p>Jazz, soul and space stay subtle. They live in the structure and small details, never in clip art.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="voice">
+    <div class="wrap">
+      <h2 id="voice">Voice</h2>
+      <p class="lede">Talk like a good neighbor who happens to build websites: plain, specific and straight about what things cost and how long they take.</p>
+      <div class="do-dont">
+        <div>
+          <h3>Sounds like us</h3>
+          <ul>
+            <li>"Your homepage is built to load fast on a phone."</li>
+            <li>"You'll own the domain, the hosting and the site."</li>
+            <li>"Book a free 20-minute call."</li>
+            <li>"Hablo español. Falo português."</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Never sounds like this</h3>
+          <ul>
+            <li>"Unlock your digital potential."</li>
+            <li>"Cutting-edge, seamless, world-class solutions."</li>
+            <li>"Hackers are coming for your business."</li>
+            <li>"Click here to learn more."</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Three words</h3>
+          <ul>
+            <li>Reliable</li>
+            <li>Fast</li>
+            <li>Honest</li>
+          </ul>
+          <p class="small muted" style="margin-top:var(--space-3)">And one we never want to hear: cookie-cutter.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="logo">
+    <div class="wrap stack-lg">
+      <div class="stack">
+        <h2 id="logo">Logo</h2>
+        <p class="lede">A record that is also a ringed planet, beside the name in Instrument Serif. The midnight version is the main one.</p>
+      </div>
+      <div class="two-col">
+        <div class="logo-stage dark"><img src="../assets/brand/logo-dark.svg" alt="Swing Shift Web logo on midnight" width="560" height="112"></div>
+        <div class="logo-stage light"><img src="../assets/brand/logo-light.svg" alt="Swing Shift Web logo on light" width="560" height="112"></div>
+      </div>
+      <div class="two-col">
+        <div class="stack">
+          <h3>The mark alone</h3>
+          <p>For profile pictures on LinkedIn, Upwork and GitHub, and for small stamps. The tiny version drops the grooves and thickens the ring so it stays clear in a browser tab.</p>
+          <div class="marks">
+            <figure><img src="../assets/brand/mark-dark.svg" alt="" width="120" height="120">Profile picture</figure>
+            <figure><img src="../assets/brand/mark-light.svg" alt="" width="120" height="120">On light</figure>
+            <figure><img src="../assets/brand/favicon-32.png" alt="" width="32" height="32">Browser tab</figure>
+          </div>
+        </div>
+        <div class="stack">
+          <h3>Clear space</h3>
+          <p>Leave at least the record's radius of empty space on every side. Never place it closer to an edge than that.</p>
+          <span class="clear"><img src="../assets/brand/logo-light-compact.svg" alt="" width="560" height="112"></span>
+        </div>
+      </div>
+      <div class="do-dont">
+        <div>
+          <h3>Do</h3>
+          <ul>
+            <li>Use the midnight version on dark backgrounds and the light version on light ones</li>
+            <li>Use the SVG files so it stays sharp at any size</li>
+            <li>Keep "Web" in brass on midnight and verdigris on light</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Don't</h3>
+          <ul>
+            <li>Stretch, rotate, outline or add shadows</li>
+            <li>Recolor it or put brass on a light background</li>
+            <li>Set the name in another font or redraw the ring</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="colortype">
+    <div class="wrap two-col">
+      <div class="stack">
+        <h2 id="colortype">Color and type</h2>
+        <p>Midnight, sleeve gray, verdigris and one brass highlight. Instrument Serif for the voice, Schibsted Grotesk for the facts. The <a href="../design-system/">design system</a> has every value, contrast ratio and size.</p>
+      </div>
+      <div class="swatches">
+        <div class="swatch"><div class="swatch-chip" style="background:#1b2333"></div><div class="swatch-body"><strong>Midnight</strong><span class="num">#1B2333</span></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#efeee9"></div><div class="swatch-body"><strong>Sleeve</strong><span class="num">#EFEEE9</span></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#2f6f66"></div><div class="swatch-body"><strong>Verdigris</strong><span class="num">#2F6F66</span></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#d4a24c"></div><div class="swatch-body"><strong>Brass</strong><span class="num">#D4A24C</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="motifs">
+    <div class="wrap stack-lg">
+      <div class="stack">
+        <h2 id="motifs">Liner notes</h2>
+        <p class="lede">Four small details carry the record idea. Use them as structure, never as decoration.</p>
+      </div>
+      <dl class="notes">
+        <div><dt>Track list</dt><dd>Services are two sides of a record. Side A, Build. Side B, Protect. Each track is one plain line about what it does for the client.</dd></div>
+        <div><dt>Catalog numbers</dt><dd>Every finished site gets a number in order: SSW-001, SSW-002 and on. Use it in the portfolio, proposals and invoices.</dd></div>
+        <div><dt>Session credits</dt><dd>Who made it, where, in which languages and with what training. Facts only, listed like credits on a sleeve.</dd></div>
+        <div><dt>The ring</dt><dd>Space appears once: the ring around the record. Don't add stars, planets or orbits anywhere else.</dd></div>
+      </dl
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="imagery">
+    <div class="wrap two-col">
+      <div class="stack">
+        <h2 id="imagery">Imagery</h2>
+        <p>Show the real work: screenshots of finished sites, taken at the sizes people use them. When Jean's photo is used, it's a real, recent photo, not a studio stock look.</p>
+      </div>
+      <div class="do-dont">
+        <div><h3>Use</h3><ul><li>Real screenshots of client sites</li><li>Real photos of Jean and of Worcester</li></ul></div>
+        <div><h3>Avoid</h3><ul><li>Stock handshakes and laptops</li><li>Saxophones, music notes, neon, star fields</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="applications" style="border-bottom:0">
+    <div class="wrap two-col">
+      <div class="stack">
+        <h2 id="applications">Email signature</h2>
+        <p>Plain text with the mark, so it reads well in any email app. Same details everywhere: name, studio, one link.</p>
+      </div>
+      <div class="sig">
+        <img src="../assets/brand/mark-dark.svg" alt="" width="56" height="56">
+        <div><strong>Jean Berrios-Marquez</strong><br>Swing Shift Web, Worcester, Massachusetts<br><a href="https://swingshiftweb.com">swingshiftweb.com</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <img src="../assets/brand/logo-dark.svg" alt="Swing Shift Web" width="560" height="112">
+    <ul>
+      <li><a href="../privacy/">Privacy</a></li>
+      <li><a href="../terms/">Terms</a></li>
+      <li><a href="../accessibility/">Accessibility</a></li>
+      <li><a href="https://github.com/CyberJean98/swingshiftweb">Source on GitHub</a></li>
+    </ul>
+    <p>Fonts: Instrument Serif and Schibsted Grotesk, SIL Open Font License. No cookies, analytics or trackers.</p>
+  </div>
+</footer>
+</body>
+</html>

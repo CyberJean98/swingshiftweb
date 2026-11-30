@@ -213,7 +213,9 @@ def lockup(dark=True, tagline=True):
     if tagline:
         d3, w3 = text_path("schibsted-grotesk-variable.woff2", "Web design and security, Worcester, Massachusetts", 13, 212, 142, wght=500)
         body += f'<path d="{d3}" fill="{ink}" fill-opacity=".8"/>'
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 200" width="{width}" height="200" '
+    # tight box: mark spans y 48-152, ring reaches x 27; 4px breathing room
+    x0, y0, h = 22, 44, 112
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{x0} {y0} {width - x0} {h}" width="{width - x0}" height="{h}" '
             f'role="img" aria-label="Swing Shift Web">{body}</svg>')
 
 

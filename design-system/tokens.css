@@ -1,0 +1,81 @@
+/* Swing Shift Web design tokens. Source of truth: this file. Mirror into the WordPress theme.json. */
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../assets/fonts/instrument-serif-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../assets/fonts/instrument-serif-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("../assets/fonts/schibsted-grotesk-variable.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Color: After hours */
+  --midnight: #1b2333;
+  --midnight-2: #2a3448;      /* raised surface on midnight, record disc */
+  --sleeve: #efeee9;          /* page ground */
+  --sleeve-2: #e4e2db;        /* recessed band on sleeve */
+  --paper: #f8f7f3;           /* cards on sleeve */
+  --verdigris: #2f6f66;       /* the accent: clickable things only */
+  --verdigris-deep: #255a53;  /* hover / pressed */
+  --brass: #d4a24c;           /* one highlight, on midnight only */
+  --ink: var(--midnight);
+  --ink-2: #4a5263;           /* secondary text on sleeve, 6.8:1; also field borders */
+  --on-midnight: #efeee9;
+  --on-midnight-2: #b9bfcc;   /* secondary text on midnight, 8.5:1 */
+  --rule: rgb(27 35 51 / 0.16);
+  --rule-strong: rgb(27 35 51 / 0.32);
+  --rule-on-midnight: rgb(239 238 233 / 0.18);
+  --danger: #a3352b;          /* form errors, 6.3:1 on paper */
+
+  /* Type */
+  --font-serif: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Schibsted Grotesk", "Segoe UI", system-ui, sans-serif;
+  --text-small: 0.875rem;                                  /* 14px: captions, credits */
+  --text-body: 1.0625rem;                                  /* 17px */
+  --text-lede: clamp(1.1875rem, 1.05rem + 0.5vw, 1.375rem);
+  --text-h3: clamp(1.625rem, 1.3rem + 1vw, 2rem);          /* serif */
+  --text-h2: clamp(2.375rem, 1.6rem + 2.6vw, 3.5rem);      /* serif */
+  --text-display: clamp(3.25rem, 1.9rem + 5.4vw, 6rem);    /* serif, about 3.3x body */
+  --leading-tight: 1.02;
+  --leading-heading: 1.1;
+  --leading-body: 1.6;
+  --tracking-display: -0.02em;
+  --measure: 66ch;
+
+  /* Space (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 7rem;
+  --section-gap: clamp(4.5rem, 3rem + 5vw, 7rem);
+  --gutter: clamp(1.25rem, 0.6rem + 3vw, 3rem);
+  --max-width: 76rem;
+
+  /* Shape and depth: borders only, no shadows */
+  --radius-control: 6px;
+  --radius-card: 12px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 140ms;
+  --dur-base: 260ms;
+}

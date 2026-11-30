@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design system | Swing Shift Web</title>
+<meta name="description" content="Colors, type, spacing and components for Swing Shift Web, a web design studio in Worcester, Massachusetts.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/instrument-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/schibsted-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/brand/logo-dark-compact.svg" alt="Swing Shift Web" width="560" height="112"></a>
+    <nav aria-label="Concept">
+      <ul>
+        <li><a href="../">Overview</a></li>
+        <li><a href="../brand/">Brand book</a></li>
+        <li><a href="./" aria-current="page">Design system</a></li>
+        <li><a href="https://github.com/CyberJean98/swingshiftweb">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-head">
+    <div class="wrap stack">
+      <h1>Design system</h1>
+      <p class="lede">Every color, size and component the Swing Shift Web site is built from. The live components on this page are the same code the site and the WordPress theme use.</p>
+    </div>
+  </div>
+
+  <section class="ref-section" aria-labelledby="color">
+    <div class="wrap">
+      <h2 id="color">Color: After hours</h2>
+      <p class="lede">One neutral family, one accent, one highlight. Verdigris, the green a brass horn turns with age, marks everything you can click. Brass appears once, and only on midnight.</p>
+      <div class="swatches">
+        <div class="swatch"><div class="swatch-chip" style="background:#1b2333"></div><div class="swatch-body"><strong>Midnight</strong><span class="num">#1B2333</span><span class="muted">Text, header, dark bands. 13.5:1 on sleeve.</span></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#efeee9"></div><div class="swatch-body"><strong>Sleeve</strong><span class="num">#EFEEE9</span><span class="muted">Page ground.</span></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#2f6f66"></div><div class="swatch-body"><strong>Verdigris</strong><span class="num">#2F6F66</span><span class="muted">Buttons and links only. White text 5.9:1.</span></div></div>
+        <div class="swatch"><div class="swatch-chip" style="background:#d4a24c"></div><div class="swatch-body"><strong>Brass</strong><span class="num">#D4A24C</span><span class="muted">One highlight on midnight. 6.8:1 there, never on sleeve.</span></div></div>
+      </div>
+      <div class="table-scroll" style="margin-top:var(--space-6)">
+        <table class="tokens">
+          <thead><tr><th scope="col">Token</th><th scope="col">Value</th><th scope="col">Use</th><th scope="col">Contrast</th></tr></thead>
+          <tbody>
+            <tr><td><span class="code">--ink-2</span></td><td class="num">#4A5263</td><td>Secondary text and field borders on sleeve</td><td class="num">6.8:1</td></tr>
+            <tr><td><span class="code">--paper</span></td><td class="num">#F8F7F3</td><td>Cards and fields on sleeve</td><td></td></tr>
+            <tr><td><span class="code">--sleeve-2</span></td><td class="num">#E4E2DB</td><td>Recessed bands, hover fills</td><td></td></tr>
+            <tr><td><span class="code">--midnight-2</span></td><td class="num">#2A3448</td><td>Raised surfaces on midnight, the record disc</td><td></td></tr>
+            <tr><td><span class="code">--on-midnight-2</span></td><td class="num">#B9BFCC</td><td>Secondary text on midnight</td><td class="num">8.5:1</td></tr>
+            <tr><td><span class="code">--verdigris-deep</span></td><td class="num">#255A53</td><td>Button hover and pressed</td><td class="num">7.9:1 with white</td></tr>
+            <tr><td><span class="code">--danger</span></td><td class="num">#A3352B</td><td>Form errors only</td><td class="num">6.3:1 on paper</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="type">
+    <div class="wrap">
+      <h2 id="type">Type</h2>
+      <p class="lede">Instrument Serif carries the voice, like the title on a sleeve. Schibsted Grotesk carries the facts. Both are self-hosted under the SIL Open Font License, so no visitor data goes to a font service.</p>
+      <div class="specimen">
+        <div class="spec-row"><span class="label">Display<br>Instrument Serif, 52 to 96px</span><p style="font-family:var(--font-serif);font-size:var(--text-display);line-height:var(--leading-tight);letter-spacing:var(--tracking-display);max-width:none">Websites that keep time</p></div>
+        <div class="spec-row"><span class="label">Heading 2<br>Instrument Serif, 38 to 56px</span><p style="font-family:var(--font-serif);font-size:var(--text-h2);line-height:var(--leading-heading)">Side A, Build</p></div>
+        <div class="spec-row"><span class="label">Heading 3<br>Instrument Serif, 26 to 32px</span><p style="font-family:var(--font-serif);font-size:var(--text-h3);line-height:var(--leading-heading)">A site that loads fast on a phone</p></div>
+        <div class="spec-row"><span class="label">Lede<br>Schibsted Grotesk, 19 to 22px</span><p class="lede">Reliable, fast and honest websites for Worcester small businesses.</p></div>
+        <div class="spec-row"><span class="label">Body<br>Schibsted Grotesk, 17px, 1.6</span><p>Every site starts with a design system and a short brand book, so your colors, fonts and voice stay consistent long after launch. Lines stay under 66 characters so they read easily on any screen.</p></div>
+        <div class="spec-row"><span class="label">Small and credits<br>Schibsted Grotesk, 14px, tabular figures</span><p class="small"><span class="num">SSW-001</span> &nbsp; Recorded in Worcester, Massachusetts, <span class="num">2026</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="space">
+    <div class="wrap">
+      <h2 id="space">Space and shape</h2>
+      <p class="lede">A 4px base. Tight inside groups, generous between sections. Depth comes from borders, never shadows. Controls round at 6px, cards at 12px.</p>
+      <div class="table-scroll">
+        <table class="tokens">
+          <thead><tr><th scope="col">Token</th><th scope="col">Size</th><th scope="col">Typical use</th></tr></thead>
+          <tbody>
+            <tr><td><span class="code">--space-2</span></td><td class="num">8px</td><td>Icon to label, label to field</td></tr>
+            <tr><td><span class="code">--space-4</span></td><td class="num">16px</td><td>Paragraph rhythm, track rows</td></tr>
+            <tr><td><span class="code">--space-5</span></td><td class="num">24px</td><td>Card padding, button padding</td></tr>
+            <tr><td><span class="code">--space-7</span></td><td class="num">48px</td><td>Between groups in a section</td></tr>
+            <tr><td><span class="code">--section-gap</span></td><td class="num">72 to 112px</td><td>Between sections, the same everywhere</td></tr>
+            <tr><td><span class="code">--gutter</span></td><td class="num">20 to 48px</td><td>Page edges, equal left and right</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="actions">
+    <div class="wrap">
+      <h2 id="actions">Buttons and links</h2>
+      <p class="lede">One primary button per view, always the same action: booking a call. Buttons say exactly what happens next.</p>
+      <div class="two-col">
+        <div class="demo stack">
+          <div class="btn-row"><a class="btn btn-primary" href="https://calendar.app.google/3RpfjjBWRSd9tBPr6">Book a free call</a><a class="btn btn-secondary" href="#catalog">See the work</a></div>
+          <p>Inline links look like <a href="#type">this</a>: verdigris, underlined, a thicker line on hover.</p>
+          <p class="small muted">Disabled state, for forms that are still sending: <span class="btn" aria-disabled="true" role="button">Sending</span></p>
+        </div>
+        <div class="demo is-dark band-midnight stack">
+          <div class="btn-row"><a class="btn btn-primary" href="https://calendar.app.google/3RpfjjBWRSd9tBPr6">Book a free call</a><a class="btn btn-secondary" href="mailto:jeanberrios53@gmail.com">Email Jean</a></div>
+          <p>On midnight, links underline in <a href="#color">brass</a> and focus rings turn brass.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="tracklist">
+    <div class="wrap">
+      <h2 id="tracklist">Track list</h2>
+      <p class="lede">Services are listed like the back of a record: two sides, numbered tracks, one line each on what it means for you.</p>
+      <div class="side">
+        <div class="side-head"><h3>Side A, Build</h3><p>Every project</p></div>
+        <ol class="tracks">
+          <li class="track"><span class="track-code">A1</span><span class="track-title">A site that loads fast on a phone</span><span class="track-meta">HTML and WordPress</span><span class="track-desc">Built mobile first around the one thing you want visitors to do: call, book or ask for a quote.</span></li>
+          <li class="track"><span class="track-code">A2</span><span class="track-title">Your brand, written down</span><span class="track-meta">Design system, brand book</span><span class="track-desc">Colors, fonts and voice on a few clear pages, so your site and everything after it stays consistent.</span></li>
+          <li class="track"><span class="track-code">A3</span><span class="track-title">A theme you can edit yourself</span><span class="track-meta">WordPress block theme</span><span class="track-desc">Change text, photos, hours and menus in the editor, with a short video showing how.</span></li>
+        </ol>
+      </div>
+      <div class="side">
+        <div class="side-head"><h3>Side B, Protect</h3><p>Every project</p></div>
+        <ol class="tracks">
+          <li class="track"><span class="track-code">B1</span><span class="track-title">Security from day one</span><span class="track-meta">Hardening, backups</span><span class="track-desc">Login protection, careful updates and fewer plugins, from someone with a cybersecurity background.</span></li>
+          <li class="track"><span class="track-code">B2</span><span class="track-title">Open to every visitor</span><span class="track-meta">WCAG 2.1 AA</span><span class="track-desc">Readable contrast, keyboard access and screen reader support, checked with axe-core before launch.</span></li>
+          <li class="track"><span class="track-code">B3</span><span class="track-title">Privacy and legal pages</span><span class="track-meta">No trackers</span><span class="track-desc">Privacy, terms and accessibility pages written for how your site actually works.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="catalog">
+    <div class="wrap">
+      <h2 id="catalog">Catalog cards</h2>
+      <p class="lede">Each piece of work gets a catalog number and credits, like a record. These three are concept sites for fictional businesses.</p>
+      <div class="catalog">
+        <article class="record">
+          <div class="record-art"><img src="../assets/work/northbound.webp" alt="" width="1200" height="750" loading="lazy"></div>
+          <div class="record-body">
+            <span class="record-no">SSW-001</span>
+            <h3><a href="https://cyberjean98.github.io/northbound-roofing/">Northbound Roofing</a></h3>
+            <dl class="credits"><dt>Client</dt><dd>Roofing company, fictional</dd><dt>Direction</dt><dd>Clean Pro</dd><dt>Stack</dt><dd>HTML, WordPress block theme</dd><dt>Year</dt><dd class="num">2026</dd></dl>
+          </div>
+        </article>
+        <article class="record">
+          <div class="record-art"><img src="../assets/work/brasa.webp" alt="" width="1200" height="750" loading="lazy"></div>
+          <div class="record-body">
+            <span class="record-no">SSW-002</span>
+            <h3><a href="https://cyberjean98.github.io/brasa-restaurant/">Brasa</a></h3>
+            <dl class="credits"><dt>Client</dt><dd>Wood-fired restaurant, fictional</dd><dt>Direction</dt><dd>Warm Local</dd><dt>Stack</dt><dd>HTML, WordPress block theme</dd><dt>Year</dt><dd class="num">2026</dd></dl>
+          </div>
+        </article>
+        <article class="record">
+          <div class="record-art"><img src="../assets/work/lockline.webp" alt="" width="1200" height="750" loading="lazy"></div>
+          <div class="record-body">
+            <span class="record-no">SSW-003</span>
+            <h3><a href="https://cyberjean98.github.io/lockline-security/">Lockline Security</a></h3>
+            <dl class="credits"><dt>Client</dt><dd>IT security firm, fictional</dd><dt>Direction</dt><dd>Technical Dark</dd><dt>Stack</dt><dd>HTML, WordPress block theme</dd><dt>Year</dt><dd class="num">2026</dd></dl>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section band-midnight" aria-labelledby="band" style="border-bottom:0">
+    <div class="wrap two-col">
+      <div class="stack-lg">
+        <hr class="brass-rule">
+        <h2 id="band">The after-hours band</h2>
+        <p class="lede">The one dark section on a page, for the call to action and the session credits. Brass lives here and nowhere else.</p>
+        <div class="btn-row"><a class="btn btn-primary" href="https://calendar.app.google/3RpfjjBWRSd9tBPr6">Book a free call</a><a class="btn btn-secondary" href="mailto:jeanberrios53@gmail.com">Email Jean</a></div>
+      </div>
+      <div class="stack">
+        <h3>Session credits</h3>
+        <dl class="credits" style="font-size:1rem">
+          <dt>Design and build</dt><dd>Jean Berrios-Marquez</dd>
+          <dt>Recorded in</dt><dd>Worcester, Massachusetts</dd>
+          <dt>Languages</dt><dd>English, Spanish, Portuguese</dd>
+          <dt>Security</dt><dd>Google Cybersecurity Certificate</dd>
+          <dt>Service</dt><dd>United States Navy veteran</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="ref-section" aria-labelledby="forms">
+    <div class="wrap">
+      <h2 id="forms">Form fields</h2>
+      <p class="lede">Labels sit above fields, help text says how the answer is used, and errors name the problem and the fix.</p>
+      <div class="two-col">
+        <form class="demo stack" onsubmit="return false" novalidate>
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" placeholder="Maria Santos"></div>
+          <div class="field is-error"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" value="maria@" aria-invalid="true" aria-describedby="f-email-err f-email-help"><span class="error" id="f-email-err">Add the rest of your email address, like maria@example.com.</span><span class="help" id="f-email-help">Used only to reply to you. See the privacy policy.</span></div>
+        </form>
+        <div class="stack muted">
+          <p>Fields are 48px tall so they're easy to tap. Borders use the secondary ink color so they stay visible at 6.8:1.</p>
+          <p>The focus ring is verdigris on fields and midnight everywhere else, 3px with a gap, so keyboard users always see where they are.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <img src="../assets/brand/logo-dark.svg" alt="Swing Shift Web" width="560" height="112">
+    <ul>
+      <li><a href="../privacy/">Privacy</a></li>
+      <li><a href="../terms/">Terms</a></li>
+      <li><a href="../accessibility/">Accessibility</a></li>
+      <li><a href="https://github.com/CyberJean98/swingshiftweb">Source on GitHub</a></li>
+    </ul>
+    <p>Fonts: Instrument Serif and Schibsted Grotesk, SIL Open Font License. No cookies, analytics or trackers.</p>
+  </div>
+</footer>
+</body>
+</html>

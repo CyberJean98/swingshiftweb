@@ -1,0 +1,23 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "instrument serif",
+        "createdAt": "2026-11-30T04:02:59.472Z",
+        "reason": "Pinned: the approved logo wordmark is Instrument Serif; headlines match it"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "**/*.html"
+        ],
+        "createdAt": "2026-11-30T04:03:04.886Z",
+        "reason": "Pinned: Jean chose palette A (sleeve #EFEEE9) on 2026-11-29"
+      }
+    ]
+  }
+}
