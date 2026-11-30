@@ -81,17 +81,17 @@ def grooves(cx, cy, radii, color):
 
 # ---------- marks ----------
 
-def mark_ringed(cx, cy, r, dark=False):
+def mark_ringed(cx, cy, r, dark=False, disc=None, ring_w=0.1, show_grooves=True):
     ring = BRASS if dark else VERDIGRIS
-    disc = "#2A3448" if dark else MIDNIGHT
+    disc = disc or ("#2A3448" if dark else MIDNIGHT)
     rx, ry, rot = r * 1.62, r * 0.42, -18
     back = ellipse_arc(cx, cy, rx, ry, rot, math.pi, 2 * math.pi)
     front = ellipse_arc(cx, cy, rx, ry, rot, 0, math.pi)
-    w = r * 0.1
+    w = r * ring_w
     return (
         f'<path d="{back}" fill="none" stroke="{ring}" stroke-width="{w:.1f}" stroke-linecap="round"/>'
         f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{disc}"/>'
-        + grooves(cx, cy, [r * 0.84, r * 0.70, r * 0.56], SLEEVE)
+        + (grooves(cx, cy, [r * 0.84, r * 0.70, r * 0.56], SLEEVE) if show_grooves else "")
         + f'<circle cx="{cx}" cy="{cy}" r="{r*0.27:.1f}" fill="{ring}"/>'
         f'<circle cx="{cx}" cy="{cy}" r="{r*0.05:.1f}" fill="{disc}"/>'
         f'<path d="{front}" fill="none" stroke="{ring}" stroke-width="{w:.1f}" stroke-linecap="round"/>'
@@ -186,3 +186,46 @@ if __name__ == "__main__":
     for name, content in files.items():
         (OUT / name).write_text(content)
     print("wrote", len(files), "files to", OUT)
+
+
+# ---------- final package (concept 1 chosen 2026-11-29) ----------
+
+def mark_svg(size, dark=True, pad=0.0, icon=False):
+    s = 200
+    r = 52 if icon else 58
+    if icon:  # lighter disc, thick ring, no grooves so it survives 16-32px
+        body = mark_ringed(s / 2, s / 2, r, dark, disc="#46556F" if dark else None, ring_w=0.2, show_grooves=False)
+    else:
+        body = mark_ringed(s / 2, s / 2, r, dark)
+    bg = (f'<rect width="{s}" height="{s}" rx="44" fill="{MIDNIGHT if dark else SLEEVE}"/>' if pad >= 0 else "")
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {s} {s}" width="{size}" height="{size}" '
+            f'role="img" aria-label="Swing Shift Web">{bg}{body}</svg>')
+
+
+def lockup(dark=True, tagline=True):
+    ink = SLEEVE if dark else MIDNIGHT
+    acc = BRASS if dark else VERDIGRIS
+    body = mark_ringed(110, 100, 52, dark)
+    d1, w1 = text_path("instrument-serif-400.woff2", "Swing Shift", 64, 210, 112)
+    d2, w2 = text_path("instrument-serif-400-italic.woff2", "Web", 64, 210 + w1 + 12, 112)
+    body += f'<path d="{d1}" fill="{ink}"/><path d="{d2}" fill="{acc}"/>'
+    width = int(210 + w1 + 12 + w2 + 24)
+    if tagline:
+        d3, w3 = text_path("schibsted-grotesk-variable.woff2", "Web design and security, Worcester, Massachusetts", 13, 212, 142, wght=500)
+        body += f'<path d="{d3}" fill="{ink}" fill-opacity=".8"/>'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 200" width="{width}" height="200" '
+            f'role="img" aria-label="Swing Shift Web">{body}</svg>')
+
+
+def build_final():
+    out = ROOT / "assets/brand"
+    out.mkdir(parents=True, exist_ok=True)
+    files = {
+        "logo-dark.svg": lockup(True), "logo-light.svg": lockup(False),
+        "logo-dark-compact.svg": lockup(True, False), "logo-light-compact.svg": lockup(False, False),
+        "mark-dark.svg": mark_svg(200, True), "mark-light.svg": mark_svg(200, False),
+        "favicon.svg": mark_svg(32, True, icon=True),
+    }
+    for n, c in files.items():
+        (out / n).write_text(c)
+    return out
