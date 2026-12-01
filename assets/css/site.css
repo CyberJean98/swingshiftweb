@@ -291,3 +291,33 @@ section[id], footer[id] { scroll-margin-top: var(--header-h); }
 @media (max-height: 800px) and (min-width: 861px) { .home-section, .home-statement { padding-block: var(--space-7); } .home-section .section-head { margin-bottom: var(--space-6); } }
 .about-mark { background: var(--midnight); border-color: var(--midnight); }
 .about-mark img { width: min(78%, 30rem); }
+
+/* Flair: a record slides out of the sleeve on load; the statement plays after hours */
+.home-hero__visual { overflow: visible; border: 0; background: transparent; border-radius: 0; isolation: isolate; }
+.home-hero__visual .sleeve { position: absolute; top: 0; right: 0; bottom: 0; width: 80%; border-radius: var(--radius-card); overflow: hidden;
+  border: 1px solid var(--rule); background: var(--sleeve-2); z-index: 1; box-shadow: -18px 0 32px -24px rgb(27 35 51 / 0.45); }
+.home-hero__visual .sleeve img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+.home-hero__visual .disc { position: absolute; z-index: 0; top: 50%; left: 0; width: min(76%, calc(100% * 0.76)); aspect-ratio: 1; height: auto;
+  transform: translateY(-50%); animation: disc-out 1400ms var(--ease-out) 350ms both; }
+@keyframes disc-out {
+  from { transform: translate(28%, -50%) rotate(-140deg); }
+  to { transform: translate(0, -50%) rotate(0deg); }
+}
+.home-hero__visual:hover .disc { transform: translate(-3%, -50%) rotate(18deg); transition: transform 900ms var(--ease-out); }
+.home-hero__visual .disc { transition: transform 900ms var(--ease-out); }
+@media (prefers-reduced-motion: reduce) { .home-hero__visual .disc { animation: none; } .home-hero__visual:hover .disc { transform: translateY(-50%); } }
+@media (max-width: 860px) {
+  .home-hero__visual .sleeve { width: 82%; }
+  .home-hero__visual .disc { width: 64%; }
+}
+
+.home-statement.band-midnight { --ink: var(--on-midnight); --bg: var(--midnight); --accent: var(--brass); }
+.home-statement.band-midnight .mo-wh__text strong { color: var(--brass); }
+.home-statement.band-midnight .mo-wh__text { color: var(--on-midnight); }
+.home-hero__visual .sleeve { width: 68%; }
+.home-hero__visual .disc { width: 62%; }
+.home-statement .mo-wh__text { font-size: clamp(2.25rem, 1.2rem + 3.6vw, 4.25rem); max-width: 24ch; }
+@media (max-width: 860px) { .home-hero__visual .sleeve { width: 72%; } .home-hero__visual .disc { width: 58%; } }
+@media (max-width: 560px) { .home-hero__visual .float-card { display: none; } }
+.home-statement { padding-top: var(--space-7); }
+.home-statement .mo-wh__text { font-size: clamp(2.25rem, 1.2rem + 3.2vw, 3.75rem); max-width: 26ch; }
