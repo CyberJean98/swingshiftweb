@@ -33,7 +33,7 @@
   --verdigris-deep: #255a53;  /* hover / pressed */
   --brass: #d4a24c;           /* one highlight, on midnight only */
   --ink: var(--midnight);
-  --ink-2: #4a5263;           /* secondary text on sleeve, 6.8:1; also field borders */
+  --ink-2: #3f4757;           /* secondary text: 8.0:1 on sleeve, 7.2:1 on sleeve-2; also field borders */
   --on-midnight: #efeee9;
   --on-midnight-2: #b9bfcc;   /* secondary text on midnight, 8.5:1 */
   --rule: rgb(27 35 51 / 0.16);

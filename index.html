@@ -1,10 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Swing Shift Web | Brand and design system</title>
-<meta name="description" content="Brand, design system and website for Swing Shift Web, a web design studio in Worcester, Massachusetts.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Swing Shift Web | Websites for Worcester small businesses</title>
+<meta name="description" content="Custom websites for small businesses in Worcester, Massachusetts. Coded by hand, checked for security and accessibility before launch. Sites from $500.">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<meta name="theme-color" content="#1b2333">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Swing Shift Web | Websites for Worcester small businesses">
+<meta property="og:description" content="Custom websites for small businesses in Worcester, Massachusetts. Sites from $500, with a written quote after a free call.">
+<meta property="og:image" content="https://cyberjean98.github.io/swingshiftweb/share.jpg">
+<meta property="og:url" content="https://swingshiftweb.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://swingshiftweb.com/">
 <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
@@ -12,61 +22,191 @@
 <link rel="preload" href="assets/fonts/schibsted-grotesk-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="design-system/tokens.css">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/kit/motion.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="topbar">
+<!-- deal: kind service · palette: the brand's own After hours (start.mjs brand), Instrument Serif + Schibsted Grotesk ·
+     hero: split (the work in a portrait frame, one float card) · moment: word-highlight · rhythm: space, one midnight band ·
+     buttons: block · mark: ring (the ringed-record logo) · grounds: flat · effects: none -->
+<header class="topbar site-nav nav">
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/brand/logo-dark-compact.svg" alt="Swing Shift Web" width="560" height="112"></a>
-    <nav aria-label="Concept">
+    <a class="skip" href="#main">Skip to content</a>
+    <a class="brand" href="./"><img src="assets/brand/logo-dark-compact.svg" alt="Swing Shift Web, home" width="560" height="112"></a>
+    <nav aria-label="Main">
       <ul>
-        <li><a href="./" aria-current="page">Overview</a></li>
-        <li><a href="brand/">Brand book</a></li>
-        <li><a href="design-system/">Design system</a></li>
-        <li><a href="https://github.com/CyberJean98/swingshiftweb">GitHub</a></li>
+        <li><a href="#services">Services and prices</a></li>
+        <li><a href="#work">Sample sites</a></li>
+        <li><a href="#steps">How it works</a></li>
+        <li><a href="#about">About</a></li>
       </ul>
     </nav>
+    <a class="btn btn-primary btn-nav" href="https://calendar.app.google/3RpfjjBWRSd9tBPr6">Book a free call</a>
   </div>
 </header>
+
 <main id="main">
 
-<div class="page-head" style="border-bottom:0">
-  <div class="wrap two-col" style="align-items:center">
-    <div class="stack-lg">
-      <h1>Swing Shift Web</h1>
-      <p class="lede">The brand, design system and website for Jean Berrios-Marquez's web design studio in Worcester, Massachusetts. Reliable, fast and honest websites, built like the liner notes on a great record.</p>
-      <div class="btn-row"><a class="btn btn-primary" href="brand/">Open the brand book</a><a class="btn btn-secondary" href="design-system/">See the design system</a></div>
+  <section class="hero home-hero" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text home-hero__grid">
+      <div class="home-hero__text">
+        <h1 id="hero-h">Websites for Worcester small businesses</h1>
+        <p class="lede">Custom websites coded by hand in Worcester, Massachusetts, with security and accessibility checked on every page before launch. One-page sites start at $500.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://calendar.app.google/3RpfjjBWRSd9tBPr6">Book a free call</a>
+          <a class="btn btn-secondary" href="#services">See prices</a>
+        </div>
+      </div>
+      <div class="home-hero__visual hero__media">
+        <img src="assets/work/brasa-tall.webp" srcset="assets/work/brasa-tall-640.webp 640w, assets/work/brasa-tall.webp 1280w" sizes="(max-width: 860px) 92vw, 45vw" width="1280" height="1460" alt="The homepage of Brasa, a concept site for a fictional wood-fired pizza kitchen" fetchpriority="high">
+        <p class="float-card"><span class="float-card__dot" aria-hidden="true"></span>You get a written quote after the call. Nothing is billed until you sign it.</p>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section home-section" id="services" aria-labelledby="services-h" style="--h: 1; --hp: 2">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="services-h">Services and starting prices</h2>
+        <p class="lede">Side A builds the site. Side B checks the one you already have. Each price is where a project starts; the written quote has the final number.</p>
+      </div>
+      <div class="sides">
+        <div class="side">
+          <div class="side-head"><p>Side A</p><h3>New websites</h3></div>
+          <ol class="tracks">
+            <li class="track"><span class="track-code">A1</span><span class="track-title">One-page website</span><span class="track-meta">From $500</span><span class="track-desc">Your services, hours and contact details on one fast page, live on your own domain.</span></li>
+            <li class="track"><span class="track-code">A2</span><span class="track-title">Small-business website, up to 5 pages</span><span class="track-meta">From $1,500</span><span class="track-desc">Home, services, about, contact and one more page, in WordPress you can edit yourself.</span></li>
+            <li class="track"><span class="track-code">A3</span><span class="track-title">Custom WordPress theme</span><span class="track-meta">From $2,500</span><span class="track-desc">A theme coded from scratch for your brand, with no page builder slowing it down.</span></li>
+          </ol>
+        </div>
+        <div class="side">
+          <div class="side-head"><p>Side B</p><h3>Security and accessibility checks</h3></div>
+          <ol class="tracks">
+            <li class="track"><span class="track-code">B1</span><span class="track-title">WordPress security checkup</span><span class="track-meta">From $150</span><span class="track-desc">Logins, plugins, updates and backups checked, with a written list of what to fix first.</span></li>
+            <li class="track"><span class="track-code">B2</span><span class="track-title">Accessibility check</span><span class="track-meta">From $200</span><span class="track-desc">Every page tested against WCAG 2.1 AA, the usual ADA benchmark, with each problem and its fix listed.</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="btn-row services-cta"><a class="btn btn-primary" href="https://calendar.app.google/3RpfjjBWRSd9tBPr6">Book a free call</a><p class="small muted">The quote comes in writing after the call.</p></div>
     </div>
-    <img src="assets/brand/mark-light.svg" alt="" width="200" height="200" style="width:min(70vw, 22rem);justify-self:center">
-  </div>
-</div>
-<section class="band-midnight section" aria-labelledby="whats">
-  <div class="wrap stack-lg">
-    <hr class="brass-rule">
-    <h2 id="whats">What's in here</h2>
-    <div class="side" style="border-color:var(--on-midnight-2)">
-      <ol class="tracks">
-        <li class="track" style="border-color:var(--rule-on-midnight)"><span class="track-code" style="color:var(--on-midnight-2)">01</span><span class="track-title"><a href="brand/">Brand book</a></span><span class="track-meta" style="color:var(--on-midnight-2)">Ready</span><span class="track-desc" style="color:var(--on-midnight-2)">The idea, voice, logo, color, type and the liner-notes details.</span></li>
-        <li class="track" style="border-color:var(--rule-on-midnight)"><span class="track-code" style="color:var(--on-midnight-2)">02</span><span class="track-title"><a href="design-system/">Design system</a></span><span class="track-meta" style="color:var(--on-midnight-2)">Ready</span><span class="track-desc" style="color:var(--on-midnight-2)">Every color, size and live component the site is built from.</span></li>
-        <li class="track" style="border-color:var(--rule-on-midnight)"><span class="track-code" style="color:var(--on-midnight-2)">03</span><span class="track-title">Homepage</span><span class="track-meta" style="color:var(--on-midnight-2)">Next</span><span class="track-desc" style="color:var(--on-midnight-2)">The track list of services, the catalog of work and the call to book.</span></li>
-        <li class="track" style="border-color:var(--rule-on-midnight)"><span class="track-code" style="color:var(--on-midnight-2)">04</span><span class="track-title">WordPress theme</span><span class="track-meta" style="color:var(--on-midnight-2)">After the homepage</span><span class="track-desc" style="color:var(--on-midnight-2)">Installed on swingshiftweb.com, editable in the Site Editor.</span></li>
-      </ol>
+  </section>
+
+  <section class="section home-section home-work" id="work" aria-labelledby="work-h" style="--h: 1; --hp: 2">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="work-h">Three sample sites with brand books</h2>
+        <p class="lede">Each concept site comes with a brand book, a design system, a WordPress theme and privacy, terms and accessibility pages. The businesses are fictional.</p>
+      </div>
+      <div class="catalog">
+        <article class="record">
+          <div class="record-art"><img src="assets/work/northbound.webp" srcset="assets/work/northbound-600.webp 600w, assets/work/northbound.webp 1200w" sizes="(max-width: 899px) 92vw, 30vw" width="1200" height="750" alt="The homepage of Northbound Roofing" loading="lazy"></div>
+          <div class="record-body">
+            <p class="record-no"><span class="num">SSW-001</span>, Northbound Roofing</p>
+            <h3><a href="https://cyberjean98.github.io/northbound-roofing/">Website for a roofing company</a></h3>
+            <dl class="credits"><dt>Look</dt><dd>Clean and businesslike</dd><dt>Includes</dt><dd>Brand book and WordPress theme</dd></dl>
+          </div>
+        </article>
+        <article class="record">
+          <div class="record-art"><img src="assets/work/brasa.webp" srcset="assets/work/brasa-600.webp 600w, assets/work/brasa.webp 1200w" sizes="(max-width: 899px) 92vw, 30vw" width="1200" height="750" alt="The homepage of Brasa" loading="lazy"></div>
+          <div class="record-body">
+            <p class="record-no"><span class="num">SSW-002</span>, Brasa</p>
+            <h3><a href="https://cyberjean98.github.io/brasa-restaurant/">Website for a pizza kitchen</a></h3>
+            <dl class="credits"><dt>Look</dt><dd>Warm and local</dd><dt>Includes</dt><dd>Brand book and WordPress theme</dd></dl>
+          </div>
+        </article>
+        <article class="record">
+          <div class="record-art"><img src="assets/work/lockline.webp" srcset="assets/work/lockline-600.webp 600w, assets/work/lockline.webp 1200w" sizes="(max-width: 899px) 92vw, 30vw" width="1200" height="750" alt="The homepage of Lockline Security" loading="lazy"></div>
+          <div class="record-body">
+            <p class="record-no"><span class="num">SSW-003</span>, Lockline Security</p>
+            <h3><a href="https://cyberjean98.github.io/lockline-security/">Website for an IT security firm</a></h3>
+            <dl class="credits"><dt>Look</dt><dd>Dark and technical</dd><dt>Includes</dt><dd>Brand book and WordPress theme</dd></dl>
+          </div>
+        </article>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- word-highlight: one statement in its own section, one strong word -->
+  <section class="section statement home-statement" id="promise" data-moment="word-highlight" aria-label="Who builds your site" style="--h: 1">
+    <div class="wrap">
+      <div class="mo-wh__text" role="group">One person builds your site, from the first call to launch day. You talk to the same person who writes the code, sets the price on paper and tests every page <strong>before it goes live</strong>.</div>
+    </div>
+  </section>
+
+  <section class="section home-section home-steps" id="steps" aria-labelledby="steps-h" style="--h: 1; --hp: 2; --ht: 2">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="steps-h">How it works, in four steps</h2>
+        <p class="lede">You see the plan and the price before any work starts, and the finished site is yours.</p>
+      </div>
+      <div class="steps-grid">
+        <ol class="steps">
+          <li><span class="steps__no num">1</span><h3>A free 20-minute call</h3><p>We go over your business, your customers and what the site has to do.</p></li>
+          <li><span class="steps__no num">2</span><h3>A written price before work starts</h3><p>The price, the pages and the launch date on paper. Nothing is billed until you sign.</p></li>
+          <li><span class="steps__no num">3</span><h3>Approve the website design</h3><p>You sign off on the colors and type, set out like this, and on a working draft.</p></li>
+          <li><span class="steps__no num">4</span><h3>Launch the website on your domain</h3><p>The site runs on your domain and hosting, and you own all of it.</p></li>
+        </ol>
+        <div class="steps-visual"><img src="assets/work/design-system-colors.webp" srcset="assets/work/design-system-colors-640.webp 640w, assets/work/design-system-colors.webp 1280w" sizes="(max-width: 639px) 620px, (max-width: 860px) 92vw, 45vw" width="1280" height="1100" alt="The color page of the Swing Shift Web design system: midnight, sleeve, verdigris and brass swatches with their contrast ratios" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section home-section home-about" id="about" aria-labelledby="about-h" style="--h: 1">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <h2 id="about-h">About Jean Berrios-Marquez</h2>
+        <p class="lede">A web designer and developer in Worcester with a cybersecurity background, so every site starts with locked-down logins, current software and backups.</p>
+        <dl class="credits credits--lg">
+          <dt>Based in</dt><dd>Worcester, Massachusetts</dd>
+          <dt>Served</dt><dd>United States Navy veteran</dd>
+          <dt>Security</dt><dd>Google Cybersecurity Professional Certificate; studying for CompTIA Security+</dd>
+          <dt>Languages</dt><dd>English, Spanish and Portuguese</dd>
+          <dt>Contributes to</dt><dd>JAT Site Shield and JAT Shell Scanner, WordPress security plugins by Jeremy Anderson Tech: Spanish translations and testing</dd>
+        </dl>
+      </div>
+      <div class="about-mark"><img src="assets/brand/mark-dark-bare.svg" width="200" height="200" loading="lazy" alt="The Swing Shift Web mark: a record ringed like a planet"></div>
+    </div>
+  </section>
 
 </main>
-<footer class="footer">
-  <div class="wrap">
-    <img src="assets/brand/logo-dark.svg" alt="Swing Shift Web" width="560" height="112">
-    <ul>
-      <li><a href="privacy/">Privacy</a></li>
-      <li><a href="terms/">Terms</a></li>
-      <li><a href="accessibility/">Accessibility</a></li>
-      <li><a href="https://github.com/CyberJean98/swingshiftweb">Source on GitHub</a></li>
-    </ul>
-    <p>Fonts: Instrument Serif and Schibsted Grotesk, SIL Open Font License. No cookies, analytics or trackers.</p>
+
+<footer class="footer closing band-midnight" id="book" aria-labelledby="book-h">
+  <div class="wrap closing__inner">
+    <div class="closing__top">
+      <div class="closing__cta">
+        <h2 id="book-h">Book a free 20-minute call</h2>
+        <p class="lede">Pick a time on the booking page. If you would rather write, email works too, in English, Spanish or Portuguese.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://calendar.app.google/3RpfjjBWRSd9tBPr6">Book a free call</a>
+          <a class="closing__mail" href="mailto:jeanberrios53@gmail.com">Email Jean instead</a>
+        </div>
+      </div>
+      <div class="closing__ready">
+        <h3>What to have ready for the call</h3>
+        <ul>
+          <li>Your business name and what you sell</li>
+          <li>The pages you think you need</li>
+          <li>One or two websites you like, from any business</li>
+          <li>Your current site and domain, if you have them</li>
+        </ul>
+      </div>
+    </div>
+    <div class="closing__legal">
+      <img src="assets/brand/logo-dark.svg" alt="Swing Shift Web" width="560" height="112" loading="lazy">
+      <ul>
+        <li><a href="privacy/">Privacy</a></li>
+        <li><a href="terms/">Terms</a></li>
+        <li><a href="accessibility/">Accessibility</a></li>
+        <li><a href="brand/">Brand book</a></li>
+        <li><a href="design-system/">Design system</a></li>
+        <li><a href="https://github.com/CyberJean98/swingshiftweb">Source on GitHub</a></li>
+      </ul>
+      <p>© 2026 Swing Shift Web, Worcester, Massachusetts. No cookies, analytics or trackers. Sample sites are concepts for fictional businesses.</p>
+    </div>
   </div>
 </footer>
+<script type="module" src="assets/kit/system.js"></script>
+<script type="module" src="assets/kit/motion.js"></script>
 </body>
 </html>

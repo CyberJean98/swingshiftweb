@@ -29,11 +29,15 @@ Reliable, fast and honest websites for small businesses, built with security and
 - Email for now: jeanberrios53@gmail.com (a swingshiftweb.com address is being set up by Jeremy).
 - Portfolio and blog: https://cyberjean98.github.io
 
+## Decisions (2026-11-30)
+
+- No phone number on the site.
+- No photo of Jean for now; the brand mark stands in on the About section.
+- Starting prices published: one-page site from $500, up to 5 pages from $1,500, custom WordPress theme from $2,500, WordPress security checkup from $150, accessibility check from $200. Final price always in a written quote.
+- WordPress theme coded from scratch (block theme), no page builder.
+
 ## Open questions
 
-- Phone number on the site, yes or no?
-- Jean's photo on the site?
-- Published starting prices (Jeremy publishes his)?
 - Business registration (DBA) before launch?
 
 ## Stack

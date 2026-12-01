@@ -45,7 +45,12 @@ A record that is also a ringed planet, beside "Swing Shift *Web*" in Instrument 
 | `logo-dark.svg` | Primary. Midnight header, dark bands, footer. Brass ring and "Web". |
 | `logo-light.svg` | On sleeve or white. Verdigris ring and "Web". |
 | `logo-*-compact.svg` | No tagline: header and small placements |
-| `mark-dark.svg`, `mark-light.svg` | Mark alone: social avatars, stamps |
+| `mark-dark.svg`, `mark-light.svg` | Mark alone on its rounded tile: social avatars, stamps |
+| `mark-dark-bare.svg`, `mark-light-bare.svg` | Mark alone, no tile: inside panels on the site (About) |
 | `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png` | Browser tab, phone home screen. Simplified mark: lighter disc, thick ring, no grooves. |
 
 Rules: brass only on midnight; never recolor, stretch, outline or add effects; keep clear space equal to the disc's radius around the lockup.
+
+## Homepage (2026-11-30)
+
+Built with Taste Skill 2.5.1 (kind: service; hero: split; moment: word-highlight) on top of this system. Sections, one screen each at 1440x900: hero (the work in a portrait frame), services and starting prices (Side A / Side B track list), three sample sites, the statement, four steps, About Jean, and the closing call to book with the footer. The kit's motion layer and the word-highlight moment are copied to `assets/kit/`; `site.css` maps the kit's variable names to our tokens. Secondary text darkened to #3F4757 so it reads 7:1 or better on every ground.

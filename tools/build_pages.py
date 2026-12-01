@@ -1,4 +1,4 @@
-"""Builds the overview hub and the legal pages with a shared header and footer.
+"""Builds the legal pages with a shared header and footer.
 
 Run: python3 tools/build_pages.py
 """
@@ -36,7 +36,7 @@ def page(title, desc, body, depth, current=""):
     <a class="brand" href="{up or './'}"><img src="{up}assets/brand/logo-dark-compact.svg" alt="Swing Shift Web" width="560" height="112"></a>
     <nav aria-label="Concept">
       <ul>
-        {nav(up or './', 'Overview', 'home')}
+        {nav(up or './', 'Home', 'home')}
         {nav(up + 'brand/', 'Brand book', 'brand')}
         {nav(up + 'design-system/', 'Design system', 'ds')}
         {nav('https://github.com/CyberJean98/swingshiftweb', 'GitHub', '')}
@@ -128,7 +128,6 @@ A11Y = legal("Accessibility statement", "Swing Shift Web wants every visitor to 
 
 if __name__ == "__main__":
     out = {
-        "index.html": page("Swing Shift Web | Brand and design system", "Brand, design system and website for Swing Shift Web, a web design studio in Worcester, Massachusetts.", HUB, 0, "home"),
         "privacy/index.html": page("Privacy policy | Swing Shift Web", "How Swing Shift Web handles personal information.", PRIVACY, 1),
         "terms/index.html": page("Terms of service | Swing Shift Web", "Terms for using this site and working with Swing Shift Web.", TERMS, 1),
         "accessibility/index.html": page("Accessibility statement | Swing Shift Web", "Swing Shift Web's accessibility goal, measures and feedback contact.", A11Y, 1),
