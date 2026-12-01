@@ -42,4 +42,4 @@ Reliable, fast and honest websites for small businesses, built with security and
 
 ## Stack
 
-Prototype: static HTML/CSS in this repo (GitHub Pages). Production: WordPress block theme in `wordpress/`, installed on the Cloudways app. Fonts self-hosted, no trackers.
+Prototype: static HTML/CSS in this repo (GitHub Pages). Production: WordPress block theme coded from scratch in `theme/swingshift` (built by `tools/build_theme.py`, zipped to `theme/swingshift.zip`), installed on the Cloudways app. Fonts self-hosted, no trackers.

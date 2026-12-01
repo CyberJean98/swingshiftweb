@@ -1,0 +1,356 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"useRootPaddingAwareAlignments": false,
+		"layout": {
+			"contentSize": "46rem",
+			"wideSize": "76rem"
+		},
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"defaultDuotone": false,
+			"custom": false,
+			"customGradient": false,
+			"palette": [
+				{
+					"slug": "midnight",
+					"name": "Midnight",
+					"color": "#1B2333"
+				},
+				{
+					"slug": "midnight-2",
+					"name": "Midnight raised",
+					"color": "#2A3448"
+				},
+				{
+					"slug": "sleeve",
+					"name": "Sleeve",
+					"color": "#EFEEE9"
+				},
+				{
+					"slug": "sleeve-2",
+					"name": "Sleeve recessed",
+					"color": "#E4E2DB"
+				},
+				{
+					"slug": "paper",
+					"name": "Paper",
+					"color": "#F8F7F3"
+				},
+				{
+					"slug": "verdigris",
+					"name": "Verdigris",
+					"color": "#2F6F66"
+				},
+				{
+					"slug": "verdigris-deep",
+					"name": "Verdigris deep",
+					"color": "#255A53"
+				},
+				{
+					"slug": "brass",
+					"name": "Brass (on midnight only)",
+					"color": "#D4A24C"
+				},
+				{
+					"slug": "ink-2",
+					"name": "Secondary text",
+					"color": "#3F4757"
+				},
+				{
+					"slug": "on-midnight-2",
+					"name": "Secondary text on midnight",
+					"color": "#B9BFCC"
+				},
+				{
+					"slug": "white",
+					"name": "White",
+					"color": "#FFFFFF"
+				}
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": false,
+			"customFontSize": false,
+			"fontFamilies": [
+				{
+					"slug": "serif",
+					"name": "Instrument Serif",
+					"fontFamily": "\"Instrument Serif\", \"Iowan Old Style\", Georgia, serif",
+					"fontFace": [
+						{
+							"fontFamily": "Instrument Serif",
+							"fontWeight": "400",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/instrument-serif-400.woff2"
+							]
+						},
+						{
+							"fontFamily": "Instrument Serif",
+							"fontWeight": "400",
+							"fontStyle": "italic",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/instrument-serif-400-italic.woff2"
+							]
+						}
+					]
+				},
+				{
+					"slug": "sans",
+					"name": "Schibsted Grotesk",
+					"fontFamily": "\"Schibsted Grotesk\", \"Segoe UI\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Schibsted Grotesk",
+							"fontWeight": "400 900",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/schibsted-grotesk-variable.woff2"
+							]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "small",
+					"name": "Small",
+					"size": "0.875rem"
+				},
+				{
+					"slug": "body",
+					"name": "Body",
+					"size": "1.0625rem"
+				},
+				{
+					"slug": "lede",
+					"name": "Lede",
+					"size": "clamp(1.1875rem, 1.05rem + 0.5vw, 1.375rem)"
+				},
+				{
+					"slug": "h3",
+					"name": "Heading 3",
+					"size": "clamp(1.5rem, 1.3rem + 0.6vw, 1.75rem)"
+				},
+				{
+					"slug": "h2",
+					"name": "Heading 2",
+					"size": "clamp(2.375rem, 1.6rem + 2.6vw, 3.5rem)"
+				},
+				{
+					"slug": "display",
+					"name": "Display",
+					"size": "clamp(2.5rem, 1.4rem + 3.6vw, 4.5rem)"
+				}
+			]
+		},
+		"spacing": {
+			"units": [
+				"px",
+				"rem",
+				"%",
+				"vw",
+				"svh"
+			],
+			"defaultSpacingSizes": false,
+			"spacingSizes": [
+				{
+					"slug": "1",
+					"name": "XS",
+					"size": "0.5rem"
+				},
+				{
+					"slug": "2",
+					"name": "S",
+					"size": "1rem"
+				},
+				{
+					"slug": "3",
+					"name": "M",
+					"size": "1.5rem"
+				},
+				{
+					"slug": "4",
+					"name": "L",
+					"size": "2rem"
+				},
+				{
+					"slug": "5",
+					"name": "XL",
+					"size": "3rem"
+				},
+				{
+					"slug": "6",
+					"name": "2XL",
+					"size": "4.5rem"
+				},
+				{
+					"slug": "7",
+					"name": "3XL",
+					"size": "7rem"
+				}
+			]
+		},
+		"border": {
+			"radius": true,
+			"color": true,
+			"width": true,
+			"style": true
+		},
+		"shadow": {
+			"defaultPresets": false
+		}
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--sleeve)",
+			"text": "var(--wp--preset--color--midnight)"
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--sans)",
+			"fontSize": "var(--wp--preset--font-size--body)",
+			"lineHeight": "1.6"
+		},
+		"spacing": {
+			"blockGap": "1.5rem",
+			"padding": {
+				"top": "0",
+				"right": "0",
+				"bottom": "0",
+				"left": "0"
+			}
+		},
+		"elements": {
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--verdigris)"
+				},
+				":hover": {
+					"color": {
+						"text": "var(--wp--preset--color--verdigris-deep)"
+					}
+				}
+			},
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--serif)",
+					"fontWeight": "400",
+					"lineHeight": "1.1"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--display)",
+					"lineHeight": "1.02",
+					"letterSpacing": "-0.02em"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--h2)",
+					"letterSpacing": "-0.015em"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--h3)",
+					"lineHeight": "1.2"
+				}
+			},
+			"h4": {
+				"typography": {
+					"fontSize": "1.375rem",
+					"lineHeight": "1.2"
+				}
+			},
+			"button": {
+				"color": {
+					"background": "var(--wp--preset--color--verdigris)",
+					"text": "var(--wp--preset--color--white)"
+				},
+				"border": {
+					"radius": "6px"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--sans)",
+					"fontWeight": "600",
+					"fontSize": "1rem",
+					"lineHeight": "1"
+				},
+				"spacing": {
+					"padding": {
+						"top": "0.95rem",
+						"bottom": "0.95rem",
+						"left": "1.5rem",
+						"right": "1.5rem"
+					}
+				},
+				":hover": {
+					"color": {
+						"background": "var(--wp--preset--color--verdigris-deep)",
+						"text": "var(--wp--preset--color--white)"
+					}
+				},
+				":focus": {
+					"outline": {
+						"color": "var(--wp--preset--color--midnight)",
+						"offset": "3px",
+						"style": "solid",
+						"width": "3px"
+					}
+				}
+			}
+		},
+		"blocks": {
+			"core/button": {
+				"variations": {
+					"outline": {
+						"color": {
+							"background": "transparent",
+							"text": "var(--wp--preset--color--midnight)"
+						},
+						"border": {
+							"color": "var(--wp--preset--color--midnight)",
+							"width": "1px",
+							"style": "solid"
+						},
+						"spacing": {
+							"padding": {
+								"top": "calc(0.95rem - 1px)",
+								"bottom": "calc(0.95rem - 1px)",
+								"left": "calc(1.5rem - 1px)",
+								"right": "calc(1.5rem - 1px)"
+							}
+						}
+					}
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontSize": "0.95rem"
+				}
+			}
+		}
+	},
+	"templateParts": [
+		{
+			"name": "header",
+			"title": "Header",
+			"area": "header"
+		},
+		{
+			"name": "footer",
+			"title": "Footer and booking call",
+			"area": "footer"
+		}
+	],
+	"customTemplates": []
+}
