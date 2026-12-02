@@ -321,3 +321,57 @@ section[id], footer[id] { scroll-margin-top: var(--header-h); }
 @media (max-width: 560px) { .home-hero__visual .float-card { display: none; } }
 .home-statement { padding-top: var(--space-7); }
 .home-statement .mo-wh__text { font-size: clamp(2.25rem, 1.2rem + 3.2vw, 3.75rem); max-width: 26ch; }
+
+/* Hero sleeve: the back cover of the record, liner notes printed on it */
+.home-hero__visual { display: grid; align-items: center; }
+.home-hero__visual .sleeve { top: 50%; bottom: auto; transform: translateY(-50%); width: 70%; aspect-ratio: 1; height: auto;
+  background: var(--midnight); border: 0; color: var(--on-midnight); padding: clamp(1.25rem, 0.6rem + 2vw, 2.25rem);
+  display: grid; grid-template-rows: auto auto 1fr auto; gap: clamp(0.75rem, 0.3rem + 1.2vw, 1.5rem); box-shadow: -22px 0 40px -26px rgb(27 35 51 / 0.6); }
+.sleeve > * { margin: 0; }
+.sleeve__top { display: flex; justify-content: space-between; align-items: flex-start; }
+.sleeve__mark { width: clamp(44px, 2rem + 2vw, 64px); height: auto; }
+.sleeve__no, .sleeve__side, .sleeve__foot { font-size: clamp(0.75rem, 0.68rem + 0.2vw, 0.8125rem); color: var(--on-midnight-2); letter-spacing: 0.02em; margin: 0; }
+.sleeve__no { font-variant-numeric: tabular-nums; }
+.sleeve__name { font-family: var(--font-serif); font-size: clamp(2rem, 1rem + 2.6vw, 3.25rem); line-height: 1; letter-spacing: -0.02em; margin: 0; color: var(--sleeve); }
+.sleeve__name em { color: var(--brass); }
+.sleeve__tag { font-family: var(--font-serif); font-style: italic; font-size: clamp(1.0625rem, 0.9rem + 0.5vw, 1.375rem); color: var(--on-midnight-2); margin: 0.35rem 0 0; }
+.sleeve__sides { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-content: end; border-top: 1px solid var(--rule-on-midnight); padding-top: 1rem; }
+.sleeve__side { margin-bottom: 0.5rem; color: var(--brass); }
+.sleeve__sides ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; font-size: clamp(0.8125rem, 0.72rem + 0.25vw, 0.9375rem); line-height: 1.35; color: var(--sleeve); }
+.sleeve__sides span { display: inline-block; width: 2em; color: var(--on-midnight-2); font-variant-numeric: tabular-nums; }
+.home-hero__visual .disc { width: 60%; }
+@media (max-width: 860px) {
+  .home-hero__visual { min-height: 0; aspect-ratio: auto; }
+  .home-hero__visual .sleeve { position: relative; top: auto; transform: none; margin-left: auto; width: 74%; }
+  .home-hero__visual .disc { width: 62%; }
+}
+@media (max-width: 480px) { .sleeve__sides { grid-template-columns: 1fr; gap: 0.5rem; } .sleeve__sides > div:last-child { display: none; } }
+.home-hero__visual .sleeve img.sleeve__mark { width: clamp(44px, 2rem + 2vw, 64px); height: auto; object-fit: contain; position: static; }
+.home-hero__visual .sleeve { grid-template-rows: auto auto 1fr; width: 72%; }
+@media (max-width: 860px) { .home-hero__visual .sleeve { width: 76%; } }
+@media (max-width: 480px) { .sleeve__tag { display: none; } }
+
+/* Sleeve v2: a full-height cover, ringed record as the art, track list at the foot */
+.home-hero__text { grid-column: 1 / span 5; padding-right: 0; }
+.home-hero__visual { grid-column: 6 / -1; display: block; }
+.home-hero__visual .sleeve { top: 0; bottom: 0; transform: none; aspect-ratio: auto; height: auto; width: 74%;
+  grid-template-rows: auto 1fr auto; }
+.sleeve__top { gap: 1rem; }
+.sleeve__art { display: grid; place-items: center; min-height: 0; }
+.home-hero__visual .sleeve img.sleeve__mark { width: min(78%, 22rem); height: auto; max-height: 100%; }
+.home-hero__visual .disc { width: 50%; }
+@media (max-width: 860px) {
+  .home-hero__text, .home-hero__visual { grid-column: 1 / -1; }
+  .home-hero__visual { flex: none; height: auto; min-height: 0; position: relative; }
+  .home-hero__visual .sleeve { position: relative; top: auto; bottom: auto; width: 76%; margin-left: auto; aspect-ratio: 1; }
+  .home-hero__visual .sleeve img.sleeve__mark { width: min(46%, 9rem); }
+  .home-hero__visual .disc { width: 58%; }
+}
+.sleeve__no { white-space: nowrap; }
+@media (max-width: 480px) { .sleeve__art { visibility: hidden; } .sleeve__name { font-size: 1.875rem; } }
+.home-hero__text { grid-column: 1 / span 6; padding-right: var(--space-6); }
+.home-hero__visual { grid-column: 7 / -1; }
+.home-hero__visual .sleeve { width: 76%; }
+.home-hero__visual .disc { width: 52%; }
+@media (max-width: 860px) { .home-hero__text, .home-hero__visual { grid-column: 1 / -1; } .home-hero__text { padding-right: 0; } .home-hero__visual .sleeve { width: 70%; } }
+@media (max-width: 480px) { .sleeve__art { display: none; } }

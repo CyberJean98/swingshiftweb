@@ -115,16 +115,24 @@ def header():
 
 
 def hero():
+    sleeve = group([
+        group([
+            group([p('Swing Shift <em>Web</em>', "ssw-sleeve-name"), p("Websites that keep time", "ssw-sleeve-tag")], "ssw-sleeve-title"),
+            p("SSW-000", "ssw-sleeve-no"),
+        ], "ssw-sleeve-top"),
+        group([image(uri("assets/brand/mark-dark-bare.svg"), "", "ssw-sleeve-mark")], "ssw-sleeve-art"),
+        group([
+            group([p("Side A, Build", "ssw-sleeve-side"), ul(["<span>A1</span> One-page site", "<span>A2</span> Five-page site", "<span>A3</span> WordPress theme"])]),
+            group([p("Side B, Protect", "ssw-sleeve-side"), ul(["<span>B1</span> Security checkup", "<span>B2</span> Accessibility check"])]),
+        ], "ssw-sleeve-sides"),
+    ], "ssw-sleeve")
     return group([wrap([
         group([
             h(1, "Websites for Worcester small businesses"),
             p("Custom websites coded by hand in Worcester, Massachusetts, with security and accessibility checked on every page before launch. One-page sites start at $500.", "ssw-lede"),
             buttons(button("Book a free call", BOOK), button("See prices", "#services", "outline")),
         ], "ssw-hero-text"),
-        group([
-            image(uri("assets/work/brasa-tall.webp"), "The homepage of Brasa, a concept site for a fictional wood-fired pizza kitchen", "ssw-hero-art"),
-            p("You get a written quote after the call. Nothing is billed until you sign it.", "ssw-float-card"),
-        ], "ssw-hero-visual"),
+        group([image(uri("assets/brand/disc.svg"), "", "ssw-disc"), sleeve], "ssw-hero-visual"),
     ], "ssw-split")], "ssw-hero", "section")
 
 
@@ -182,7 +190,7 @@ def work():
 def statement():
     return group([wrap([
         p("One person builds your site, from the first call to launch day. You talk to the same person who writes the code, sets the price on paper and tests every page <strong>before it goes live</strong>.", "ssw-statement"),
-    ])], "ssw-section ssw-statement-section", "section", "promise")
+    ])], "ssw-section ssw-statement-section ssw-dark", "section", "promise")
 
 
 def step(n, title, text):
@@ -592,20 +600,40 @@ header.wp-block-template-part { position: sticky; top: var(--ssw-admin); z-index
 .ssw-hero-text { display: grid; gap: 1.5rem; padding-right: 2rem; }
 .ssw-hero-text h1 { max-width: 12ch; }
 .ssw-hero-text .wp-block-buttons { margin-top: 0.75rem; }
-.ssw-hero-visual { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--ssw-rule); background: var(--wp--preset--color--sleeve-2);
-  height: calc(100svh - var(--ssw-header) - var(--ssw-admin) - 6rem); min-height: 420px; max-height: 50rem; }
-.ssw-hero-art, .ssw-hero-art img { margin: 0; width: 100%; height: 100%; }
-.ssw-hero-art img { object-fit: cover; object-position: top center; }
-.ssw-float-card { position: absolute; left: 1.5rem; bottom: 1.5rem; margin: 0; width: min(19rem, calc(100% - 3rem)); background: var(--wp--preset--color--paper);
-  border: 1px solid var(--ssw-rule-strong); border-radius: 12px; padding: 1rem 1.25rem 1rem 2.25rem; font-size: var(--wp--preset--font-size--small); line-height: 1.5; }
-.ssw-float-card::before { content: ""; position: absolute; left: 1.1rem; top: 1.45rem; width: 8px; height: 8px; border-radius: 50%; background: var(--wp--preset--color--verdigris); animation: ssw-breathe 2.4s ease-in-out infinite; }
+.ssw-hero-visual { position: relative; isolation: isolate; height: calc(100svh - var(--ssw-header) - var(--ssw-admin) - 6rem); min-height: 460px; max-height: 50rem; }
+.ssw-disc { position: absolute; z-index: 0; left: 0; top: 50%; width: 52%; margin: 0 !important; transform: translateY(-50%);
+  animation: ssw-disc-out 1400ms var(--ssw-ease) 350ms both; transition: transform 900ms var(--ssw-ease); }
+.ssw-disc img { width: 100%; height: auto; display: block; }
+.ssw-hero-visual:hover .ssw-disc { transform: translate(-3%, -50%) rotate(18deg); }
+@keyframes ssw-disc-out { from { transform: translate(28%, -50%) rotate(-140deg); } to { transform: translate(0, -50%) rotate(0deg); } }
+.ssw-sleeve { position: absolute; z-index: 1; top: 0; right: 0; bottom: 0; width: 76%; margin: 0 !important; border-radius: 12px;
+  background: var(--wp--preset--color--midnight); color: var(--wp--preset--color--sleeve); padding: clamp(1.25rem, 0.6rem + 2vw, 2.25rem);
+  display: grid; grid-template-rows: auto 1fr auto; gap: 1.25rem; box-shadow: -22px 0 40px -26px rgb(27 35 51 / 0.6); }
+.ssw-sleeve > *, .ssw-sleeve-top > *, .ssw-sleeve-title > *, .ssw-sleeve-sides > *, .ssw-sleeve-sides > * > * { margin: 0; }
+.ssw-sleeve-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.ssw-sleeve-name { font-family: var(--wp--preset--font-family--serif); font-size: clamp(2rem, 1rem + 2.6vw, 3.25rem); line-height: 1; letter-spacing: -0.02em; }
+.ssw-sleeve-name em { color: var(--wp--preset--color--brass); }
+.ssw-sleeve-tag { font-family: var(--wp--preset--font-family--serif); font-style: italic; font-size: clamp(1.0625rem, 0.9rem + 0.5vw, 1.375rem); color: var(--wp--preset--color--on-midnight-2); margin-top: 0.35rem !important; }
+.ssw-sleeve-no, .ssw-sleeve-side { font-size: 0.8125rem; color: var(--wp--preset--color--on-midnight-2); white-space: nowrap; }
+.ssw-sleeve-side { color: var(--wp--preset--color--brass); margin-bottom: 0.5rem !important; }
+.ssw-sleeve-art { display: grid; place-items: center; min-height: 0; }
+.ssw-sleeve-mark { margin: 0; width: min(78%, 22rem); }
+.ssw-sleeve-mark img { width: 100%; height: auto; }
+.ssw-sleeve-sides { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; border-top: 1px solid var(--ssw-rule-dark); padding-top: 1rem; }
+.ssw-sleeve-sides ul { list-style: none; padding: 0; display: grid; gap: 0.35rem; font-size: 0.9375rem; line-height: 1.35; }
+.ssw-sleeve-sides span { display: inline-block; width: 2em; color: var(--wp--preset--color--on-midnight-2); }
+.ssw-dark { background: var(--wp--preset--color--midnight); color: var(--wp--preset--color--sleeve); }
+.ssw-dark .ssw-statement { color: var(--wp--preset--color--sleeve); }
+.ssw-dark .ssw-statement strong { color: var(--wp--preset--color--brass); }
+.ssw-dark .ssw-statement.is-split .ssw-w { color: color-mix(in oklab, var(--wp--preset--color--sleeve) 45%, var(--wp--preset--color--midnight)); }
+.ssw-dark .ssw-statement.is-split .ssw-w.is-on { color: var(--wp--preset--color--sleeve); }
+.ssw-dark .ssw-statement.is-split .ssw-w--strong.is-on { color: var(--wp--preset--color--brass); }
 @keyframes ssw-breathe { 50% { opacity: 0.35; } }
 @keyframes ssw-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 @keyframes ssw-settle { from { opacity: 0; transform: scale(1.02); } to { opacity: 1; transform: none; } }
 .ssw-hero-text > * { animation: ssw-rise 700ms var(--ssw-ease) both; }
 .ssw-hero-text > :nth-child(2) { animation-delay: 120ms; }
 .ssw-hero-text > :nth-child(3) { animation-delay: 220ms; }
-.ssw-hero-art img { animation: ssw-settle 1100ms var(--ssw-ease) both; }
 
 /* Sections */
 .ssw-section { padding-block: var(--ssw-section-pad); }
@@ -702,11 +730,14 @@ header.wp-block-template-part { position: sticky; top: var(--ssw-admin); z-index
   .ssw-split > :last-child { margin-top: 3rem; }
   .ssw-hero { min-height: 0; padding-block: 2rem 1.5rem; }
   .ssw-hero-text { padding-right: 0; }
-  .ssw-hero-visual { height: auto; aspect-ratio: 342 / 300; min-height: 240px; margin-top: 2rem !important; }
+  .ssw-hero-visual { height: auto; min-height: 0; max-height: none; margin-top: 2rem !important; }
+  .ssw-sleeve { position: relative; top: auto; bottom: auto; width: 70%; margin-left: auto !important; aspect-ratio: 1; }
+  .ssw-disc { width: 58%; }
   .ssw-hero-text .wp-block-button, .ssw-hero-text .wp-block-button__link { width: 100%; justify-content: center; }
   .ssw-hero-text .wp-block-buttons { flex-direction: column; align-items: stretch; }
   .ssw-sides { grid-template-columns: 1fr; }
 }
+@media (max-width: 480px) { .ssw-sleeve-art, .ssw-sleeve-tag, .ssw-sleeve-sides > :last-child { display: none; } .ssw-sleeve-sides { grid-template-columns: 1fr; } .ssw-sleeve-name { font-size: 1.875rem; } }
 @media (max-width: 560px) {
   .ssw-steps { grid-template-columns: 1fr; }
   .ssw-track { grid-template-columns: 2.5rem minmax(0, 1fr); }
@@ -717,6 +748,7 @@ header.wp-block-template-part { position: sticky; top: var(--ssw-admin); z-index
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
+  .ssw-hero-visual:hover .ssw-disc { transform: translateY(-50%); }
 }
 """
 
@@ -758,14 +790,14 @@ def build():
 
     for f in (ROOT / "assets/fonts").iterdir():
         shutil.copy(f, OUT / "assets/fonts" / f.name)
-    for f in ["logo-dark-compact.svg", "logo-dark.svg", "mark-dark-bare.svg", "favicon.svg", "favicon-32.png", "apple-touch-icon.png"]:
+    for f in ["logo-dark-compact.svg", "logo-dark.svg", "mark-dark-bare.svg", "disc.svg", "favicon.svg", "favicon-32.png", "apple-touch-icon.png"]:
         shutil.copy(ROOT / "assets/brand" / f, OUT / "assets/brand" / f)
-    for f in ["brasa-tall.webp", "northbound.webp", "brasa.webp", "lockline.webp", "design-system-colors.webp"]:
+    for f in ["northbound.webp", "brasa.webp", "lockline.webp", "design-system-colors.webp"]:
         shutil.copy(ROOT / "assets/work" / f, OUT / "assets/work" / f)
 
     pats = {
         "header": ("Header", "Logo, menu and the book-a-call button on midnight.", header(), False),
-        "hero": ("Hero", "Headline, starting price, two buttons and a sample site in a portrait frame.", hero(), True),
+        "hero": ("Hero", "Headline, starting price, two buttons and the record sliding out of its sleeve.", hero(), True),
         "services": ("Services and starting prices", "Side A and Side B track list with prices.", services(), True),
         "work": ("Sample sites", "Three sample sites credited like records.", work(), True),
         "statement": ("Statement", "One large sentence that turns to ink as it scrolls.", statement(), True),
