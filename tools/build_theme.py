@@ -15,7 +15,7 @@ OUT = ROOT / "theme" / "swingshift"
 BOOK = "https://calendar.app.google/3RpfjjBWRSd9tBPr6"
 EMAIL = "jeanberrios53@gmail.com"
 UPDATED = "November 30, 2026"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 
 
 # ---------------------------------------------------------------- block helpers
@@ -361,8 +361,8 @@ def theme_json():
                     {"slug": "small", "name": "Small", "size": "0.875rem"},
                     {"slug": "body", "name": "Body", "size": "1.0625rem"},
                     {"slug": "lede", "name": "Lede", "size": "clamp(1.1875rem, 1.05rem + 0.5vw, 1.375rem)"},
-                    {"slug": "h3", "name": "Heading 3", "size": "clamp(1.5rem, 1.3rem + 0.6vw, 1.75rem)"},
-                    {"slug": "h2", "name": "Heading 2", "size": "clamp(2.375rem, 1.6rem + 2.6vw, 3.5rem)"},
+                    {"slug": "heading-3", "name": "Heading 3", "size": "clamp(1.5rem, 1.3rem + 0.6vw, 1.75rem)"},
+                    {"slug": "heading-2", "name": "Heading 2", "size": "clamp(2.375rem, 1.6rem + 2.6vw, 3.5rem)"},
                     {"slug": "display", "name": "Display", "size": "clamp(2.5rem, 1.4rem + 3.6vw, 4.5rem)"},
                 ],
             },
@@ -380,8 +380,8 @@ def theme_json():
                 "link": {"color": {"text": "var(--wp--preset--color--verdigris)"}, ":hover": {"color": {"text": "var(--wp--preset--color--verdigris-deep)"}}},
                 "heading": {"typography": {"fontFamily": "var(--wp--preset--font-family--serif)", "fontWeight": "400", "lineHeight": "1.1"}},
                 "h1": {"typography": {"fontSize": "var(--wp--preset--font-size--display)", "lineHeight": "1.02", "letterSpacing": "-0.02em"}},
-                "h2": {"typography": {"fontSize": "var(--wp--preset--font-size--h2)", "letterSpacing": "-0.015em"}},
-                "h3": {"typography": {"fontSize": "var(--wp--preset--font-size--h3)", "lineHeight": "1.2"}},
+                "h2": {"typography": {"fontSize": "var(--wp--preset--font-size--heading-2)", "letterSpacing": "-0.015em"}},
+                "h3": {"typography": {"fontSize": "var(--wp--preset--font-size--heading-3)", "lineHeight": "1.2"}},
                 "h4": {"typography": {"fontSize": "1.375rem", "lineHeight": "1.2"}},
                 "button": {
                     "color": {"background": "var(--wp--preset--color--verdigris)", "text": "var(--wp--preset--color--white)"},
@@ -592,7 +592,15 @@ header.wp-block-template-part { position: sticky; top: var(--ssw-admin); z-index
 .ssw-nav .wp-block-navigation__responsive-container-open, .ssw-nav .wp-block-navigation__responsive-container-close { color: var(--wp--preset--color--sleeve); min-width: 44px; min-height: 44px; justify-content: center; }
 .ssw-nav .wp-block-navigation__responsive-container.is-menu-open { padding: 1.5rem var(--ssw-gutter); }
 .ssw-nav .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content { font-size: 1.5rem; font-family: var(--wp--preset--font-family--serif); }
-.ssw-header-cta .wp-block-button__link { min-height: 44px; padding: 0.7rem 1rem; font-size: 0.95rem; }
+.ssw-header-cta .wp-block-button__link { min-height: 44px; padding: 0.7rem 1rem; font-size: 0.95rem; white-space: nowrap; }
+.ssw-nav .wp-block-navigation__container { flex-wrap: nowrap; gap: 1.5rem; }
+.ssw-nav .wp-block-navigation-item__content { white-space: nowrap; }
+/* Tablets: the menu folds into the overlay below 1024px, not only below 600px */
+@media (max-width: 1023px) {
+  .ssw-nav .wp-block-navigation__responsive-container-open:not(.always-shown) { display: flex; }
+  .ssw-nav .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) { display: none; }
+  .ssw-nav { margin-left: auto; }
+}
 @media (max-width: 599px) { .ssw-nav { order: 3; margin-left: 0.25rem; } .ssw-header-cta { margin-left: auto; } .ssw-logo img { height: 30px; } .ssw-header-bar { gap: 0.5rem; } }
 
 /* Hero */
@@ -719,7 +727,7 @@ header.wp-block-template-part { position: sticky; top: var(--ssw-admin); z-index
 .ssw-404 { min-height: 60svh; }
 .ssw-prose { width: min(100% - 2 * var(--ssw-gutter), 46rem); margin-inline: auto; }
 .ssw-prose > * + * { margin-block-start: 1rem; }
-.ssw-prose h2 { font-size: var(--wp--preset--font-size--h3); margin-block-start: 3rem; }
+.ssw-prose h2 { font-size: var(--wp--preset--font-size--heading-3); margin-block-start: 3rem; }
 .ssw-prose h2:first-child { margin-block-start: 0; }
 .ssw-prose ul { padding-left: 1.2rem; }
 

@@ -136,12 +136,12 @@
 					"size": "clamp(1.1875rem, 1.05rem + 0.5vw, 1.375rem)"
 				},
 				{
-					"slug": "h3",
+					"slug": "heading-3",
 					"name": "Heading 3",
 					"size": "clamp(1.5rem, 1.3rem + 0.6vw, 1.75rem)"
 				},
 				{
-					"slug": "h2",
+					"slug": "heading-2",
 					"name": "Heading 2",
 					"size": "clamp(2.375rem, 1.6rem + 2.6vw, 3.5rem)"
 				},
@@ -255,13 +255,13 @@
 			},
 			"h2": {
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--h2)",
+					"fontSize": "var(--wp--preset--font-size--heading-2)",
 					"letterSpacing": "-0.015em"
 				}
 			},
 			"h3": {
 				"typography": {
-					"fontSize": "var(--wp--preset--font-size--h3)",
+					"fontSize": "var(--wp--preset--font-size--heading-3)",
 					"lineHeight": "1.2"
 				}
 			},
