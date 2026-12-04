@@ -45,7 +45,7 @@
 <!-- /wp:image --><!-- wp:paragraph {"className":"ssw-footer-links"} -->
 <p class="ssw-footer-links"><a href="<?php echo esc_url( home_url( '/privacy/' ) ); ?>">Privacy</a> <a href="<?php echo esc_url( home_url( '/terms/' ) ); ?>">Terms</a> <a href="<?php echo esc_url( home_url( '/accessibility/' ) ); ?>">Accessibility</a> <a href="https://github.com/CyberJean98/swingshiftweb">Source on GitHub</a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ssw-footer-note"} -->
-<p class="ssw-footer-note">© 2026 Swing Shift Web, Worcester, Massachusetts. No cookies for visitors, no analytics, no trackers. Sample sites are concepts for fictional businesses.</p>
+<p class="ssw-footer-note">© 2026 Swing Shift Web, Worcester, Massachusetts. No cookies for visitors and no ad trackers. Sample sites are concepts for fictional businesses.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

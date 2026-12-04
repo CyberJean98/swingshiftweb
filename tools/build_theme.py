@@ -15,7 +15,7 @@ OUT = ROOT / "theme" / "swingshift"
 BOOK = "/book/"
 EMAIL = "jeanberrios53@gmail.com"
 UPDATED = "November 30, 2026"
-VERSION = "1.0.3"
+VERSION = "1.0.4"
 
 
 # ---------------------------------------------------------------- block helpers
@@ -249,7 +249,7 @@ def footer():
         group([
             image(uri("assets/brand/logo-dark.svg"), "Swing Shift Web", "ssw-footer-logo"),
             p(legal_links, "ssw-footer-links"),
-            p("© 2026 Swing Shift Web, Worcester, Massachusetts. No cookies for visitors, no analytics, no trackers. Sample sites are concepts for fictional businesses.", "ssw-footer-note"),
+            p("© 2026 Swing Shift Web, Worcester, Massachusetts. No cookies for visitors and no ad trackers. Sample sites are concepts for fictional businesses.", "ssw-footer-note"),
         ], "ssw-legal"),
     ])], "ssw-closing", "div", "book")
 
@@ -270,15 +270,16 @@ MAIL = f'<a href="mailto:{EMAIL}">{EMAIL}</a>'
 PRIVACY = ("Privacy policy", "Swing Shift Web collects as little as possible. This page explains what is collected, why, and your rights.", [
     ("Who we are", [("p", f"Swing Shift Web is a web design studio run by Jean Berrios-Marquez in Worcester, Massachusetts. Contact: {MAIL}.")]),
     ("What this site collects", [
-        ("p", "This site has no analytics and no advertising trackers, and it sets no cookies for visitors. Fonts are served from this site, not from a font service."),
+        ("p", "This site has no advertising trackers and sets no cookies for visitors. Fonts are served from this site, not from a font service."),
         ("p", "WordPress sets login cookies only for the people who manage the site. Like every website, the servers that deliver these pages keep short technical logs (IP address, browser type, the page requested and the time). To protect the site, a security plugin also records sign-in attempts and suspicious requests, with the IP address and time.")]),
+    ("Visitor statistics", [("p", "To learn which pages people read, this site counts visits with Independent Analytics, which runs on this site's own server and shares nothing with anyone else. It uses no cookies. It records the page, the site that sent you, your browser and device type and your rough location. Your IP address is used only to work out that location and is then turned into an anonymous code that changes every month; the address itself is not saved. People logged in to manage the site are not counted.")]),
     ("When you book a call", [("p", "The booking page asks for your name, your email address and, if you like, a note about your project. The booking is saved on this site and added to Jean's Google Calendar with a Google Meet link, and the confirmation and reminder emails are sent from Jean's Gmail account. These details are used only to hold the call and prepare a quote.")]),
     ("When you email us", [("p", "If you email us, we receive the details you choose to share, such as your name, email address and what your business needs. We use them only to reply to you and to prepare a quote. We never sell or rent personal information.")]),
     ("Service providers", [
         ("ul", ["<strong>Google</strong> (Calendar, Meet and Gmail) holds booked calls, hosts the video call and delivers the site's email, under Google's privacy policy.",
                 "<strong>Cloudways</strong> hosts this site and <strong>Cloudflare</strong> provides its domain name service and protects it from attacks."]),
         ("p", "Each keeps its own technical logs under its own privacy policy.")]),
-    ("How long we keep it", [("p", "Booking records and emails are kept while we work together and for up to three years afterward for records, then deleted. A copy of each email the site sends is kept for 14 days to check it was delivered. Security logs are kept for 90 days. Server logs are kept by the hosting providers for their standard periods.")]),
+    ("How long we keep it", [("p", "Booking records and emails are kept while we work together and for up to three years afterward for records, then deleted. A copy of each email the site sends is kept for 14 days to check it was delivered. Security logs are kept for 90 days, and visitor statistics for two years. Server logs are kept by the hosting providers for their standard periods.")]),
     ("Your rights", [("p", f"Wherever you live, you can ask to see, correct or delete the personal information we hold about you. Visitors in the EU and UK have these rights under the GDPR, and California residents under the CCPA. Email {MAIL} and we will answer within 30 days.")]),
     ("Children", [("p", "This site is not aimed at children under 13, and we do not knowingly collect their information.")]),
     ("Changes", [("p", "If this policy changes, the new version will be posted here with a new date.")]),
@@ -783,7 +784,7 @@ Block theme for swingshiftweb.com, coded from scratch from the Swing Shift Web d
 
 == Privacy ==
 
-No Google Fonts, analytics, cookies for visitors or third-party embeds. Fonts are in assets/fonts. The emoji script is
+No Google Fonts, cookies for visitors, outside analytics or third-party embeds. Fonts are in assets/fonts. The emoji script is
 removed so pages make no requests to outside servers.
 
 == Copyright ==

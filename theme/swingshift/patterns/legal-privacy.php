@@ -26,9 +26,13 @@
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">What this site collects</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>This site has no analytics and no advertising trackers, and it sets no cookies for visitors. Fonts are served from this site, not from a font service.</p>
+<p>This site has no advertising trackers and sets no cookies for visitors. Fonts are served from this site, not from a font service.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
 <p>WordPress sets login cookies only for the people who manage the site. Like every website, the servers that deliver these pages keep short technical logs (IP address, browser type, the page requested and the time). To protect the site, a security plugin also records sign-in attempts and suspicious requests, with the IP address and time.</p>
+<!-- /wp:paragraph --><!-- wp:heading -->
+<h2 class="wp-block-heading">Visitor statistics</h2>
+<!-- /wp:heading --><!-- wp:paragraph -->
+<p>To learn which pages people read, this site counts visits with Independent Analytics, which runs on this site's own server and shares nothing with anyone else. It uses no cookies. It records the page, the site that sent you, your browser and device type and your rough location. Your IP address is used only to work out that location and is then turned into an anonymous code that changes every month; the address itself is not saved. People logged in to manage the site are not counted.</p>
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">When you book a call</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -50,7 +54,7 @@
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">How long we keep it</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>Booking records and emails are kept while we work together and for up to three years afterward for records, then deleted. A copy of each email the site sends is kept for 14 days to check it was delivered. Security logs are kept for 90 days. Server logs are kept by the hosting providers for their standard periods.</p>
+<p>Booking records and emails are kept while we work together and for up to three years afterward for records, then deleted. A copy of each email the site sends is kept for 14 days to check it was delivered. Security logs are kept for 90 days, and visitor statistics for two years. Server logs are kept by the hosting providers for their standard periods.</p>
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">Your rights</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->

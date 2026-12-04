@@ -3,7 +3,7 @@ Contributors: Jean Berrios-Marquez
 Requires at least: 6.6
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 
 Block theme for swingshiftweb.com, coded from scratch from the Swing Shift Web design system and brand book.
@@ -18,7 +18,7 @@ Block theme for swingshiftweb.com, coded from scratch from the Swing Shift Web d
 
 == Privacy ==
 
-No Google Fonts, analytics, cookies for visitors or third-party embeds. Fonts are in assets/fonts. The emoji script is
+No Google Fonts, cookies for visitors, outside analytics or third-party embeds. Fonts are in assets/fonts. The emoji script is
 removed so pages make no requests to outside servers.
 
 == Copyright ==
