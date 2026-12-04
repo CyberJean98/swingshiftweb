@@ -15,7 +15,7 @@ OUT = ROOT / "theme" / "swingshift"
 BOOK = "/book/"
 EMAIL = "jeanberrios53@gmail.com"
 UPDATED = "November 30, 2026"
-VERSION = "1.0.2"
+VERSION = "1.0.3"
 
 
 # ---------------------------------------------------------------- block helpers
@@ -727,6 +727,8 @@ header.wp-block-template-part { position: sticky; top: var(--ssw-admin); z-index
 .ssw-page-head .ssw-wrap { display: grid; gap: 1rem; }
 .ssw-404 { min-height: 60svh; }
 .ssw-prose { width: min(100% - 2 * var(--ssw-gutter), 46rem); margin-inline: auto; }
+/* JAT Calendar Sync booking widget: its default secondary text is 62% ink, under 4.5:1 on sleeve. */
+.jatcs { --jatcs-muted: var(--wp--preset--color--ink-2, #3f4757); }
 .ssw-prose > * + * { margin-block-start: 1rem; }
 .ssw-prose h2 { font-size: var(--wp--preset--font-size--heading-3); margin-block-start: 3rem; }
 .ssw-prose h2:first-child { margin-block-start: 0; }
