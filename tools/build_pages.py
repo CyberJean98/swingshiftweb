@@ -64,10 +64,10 @@ def page(title, desc, body, depth, current=""):
 """
 
 
-def legal(h1, lede, sections):
+def legal(h1, lede, sections, updated=UPDATED):
     parts = "".join(f'<section class="stack" aria-labelledby="s{i}"><h2 id="s{i}" style="font-size:var(--text-h3)">{h}</h2>{b}</section>'
                     for i, (h, b) in enumerate(sections))
-    return f"""<div class="page-head"><div class="wrap stack"><h1>{h1}</h1><p class="lede">{lede}</p><p class="small muted">Last updated {UPDATED}</p></div></div>
+    return f"""<div class="page-head"><div class="wrap stack"><h1>{h1}</h1><p class="lede">{lede}</p><p class="small muted">Last updated {updated}</p></div></div>
 <div class="section"><div class="wrap stack-lg" style="max-width:48rem;margin-inline:auto;width:min(100% - 2 * var(--gutter), 48rem)">{parts}</div></div>"""
 
 
@@ -100,14 +100,15 @@ HUB = f"""
 
 PRIVACY = legal("Privacy policy", "Swing Shift Web collects as little as possible. This page explains what is collected, why, and your rights.", [
     ("Who we are", f"<p>Swing Shift Web is a web design studio run by Jean Berrios-Marquez in Worcester, Massachusetts. Contact: <a href=\"mailto:{EMAIL}\">{EMAIL}</a>.</p>"),
-    ("What this site collects", "<p>This site has no contact form, no cookies, no analytics and no advertising trackers. Fonts are served from this site, not from a font service.</p><p>Like every website, the servers that deliver these pages keep short technical logs (IP address, browser type, the page requested and the time) to keep the site running and secure.</p>"),
-    ("When you contact us", "<p>If you email us or book a call, we receive the details you choose to share, such as your name, email address and what your business needs. We use them only to reply to you and to prepare a quote. We never sell or rent personal information.</p>"),
-    ("Service providers", "<ul><li><strong>Google Calendar appointment pages</strong> handle call bookings under Google's privacy policy.</li><li><strong>Cloudways</strong> hosts the live site and <strong>Cloudflare</strong> provides its domain name service.</li><li><strong>GitHub Pages</strong> hosts this design preview.</li></ul><p>Each keeps its own technical logs under its own privacy policy.</p>"),
-    ("How long we keep it", "<p>Emails and booking details are kept while we work together and for up to three years afterward for records, then deleted. Server logs are kept by the hosting providers for their standard periods.</p>"),
+    ("What this site collects", "<p>This preview has no forms, no cookies, no analytics and no advertising trackers. Fonts are served from this site, not from a font service.</p><p>Like every website, the servers that deliver these pages keep short technical logs (IP address, browser type, the page requested and the time) to keep the site running and secure.</p>"),
+    ("When you book a call", "<p>Calls are booked on <a href=\"https://swingshiftweb.com/book/\">swingshiftweb.com</a>. The booking page asks for your name, your email address and, if you like, a note about your project. The booking is added to Jean's Google Calendar with a Google Meet link, and the confirmation and reminder emails come from Jean's Gmail account. These details are used only to hold the call and prepare a quote.</p>"),
+    ("When you email us", "<p>If you email us, we receive the details you choose to share, such as your name, email address and what your business needs. We use them only to reply to you and to prepare a quote. We never sell or rent personal information.</p>"),
+    ("Service providers", "<ul><li><strong>Google</strong> (Calendar, Meet and Gmail) holds booked calls, hosts the video call and delivers email, under Google's privacy policy.</li><li><strong>Cloudways</strong> hosts the live site and <strong>Cloudflare</strong> provides its domain name service and protects it from attacks.</li><li><strong>GitHub Pages</strong> hosts this design preview.</li></ul><p>Each keeps its own technical logs under its own privacy policy.</p>"),
+    ("How long we keep it", "<p>Booking records and emails are kept while we work together and for up to three years afterward for records, then deleted. The live site keeps a copy of each email it sends for 14 days to check delivery, and its security logs for 90 days. Server logs are kept by the hosting providers for their standard periods.</p>"),
     ("Your rights", f"<p>Wherever you live, you can ask to see, correct or delete the personal information we hold about you. Visitors in the EU and UK have these rights under the GDPR, and California residents under the CCPA. Email <a href=\"mailto:{EMAIL}\">{EMAIL}</a> and we will answer within 30 days.</p>"),
     ("Children", "<p>This site is not aimed at children under 13, and we do not knowingly collect their information.</p>"),
     ("Changes", "<p>If this policy changes, the new version will be posted here with a new date.</p>"),
-])
+], updated="December 4, 2026")
 
 TERMS = legal("Terms of service", "The plain-language terms for using this site and for working with Swing Shift Web.", [
     ("Using this site", "<p>You may read and share this site. The brand, logo and written content belong to Swing Shift Web. The design system code is published on GitHub for reference.</p>"),

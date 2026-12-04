@@ -17,7 +17,7 @@
 <!-- wp:navigation-link {"label":"About","url":"<?php echo esc_url( home_url( '/#about' ) ); ?>","kind":"custom","isTopLevelLink":true} /-->
 <!-- /wp:navigation --><!-- wp:buttons {"className":"ssw-header-cta"} -->
 <div class="wp-block-buttons ssw-header-cta"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://calendar.app.google/3RpfjjBWRSd9tBPr6">Book a free call</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/book/">Book a free call</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->

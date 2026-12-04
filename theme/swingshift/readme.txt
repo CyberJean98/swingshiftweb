@@ -3,7 +3,7 @@ Contributors: Jean Berrios-Marquez
 Requires at least: 6.6
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 
 Block theme for swingshiftweb.com, coded from scratch from the Swing Shift Web design system and brand book.

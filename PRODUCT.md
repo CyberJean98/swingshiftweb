@@ -25,7 +25,7 @@ Reliable, fast and honest websites for small businesses, built with security and
 - Speaks English, Spanish and Portuguese.
 - Contributor to Jeremy Anderson Tech's WordPress security plugins (JAT Site Shield, JAT Shell Scanner): Spanish translations, testing.
 - Three sample sites, all fictional concept businesses: Northbound Roofing (Clean Pro), Brasa (Warm Local), Lockline Security (Technical Dark). Each has a brand book, design system, WordPress theme and Privacy/Terms/Accessibility pages; axe-core reports 0 WCAG 2.1 AA violations.
-- Booking: https://calendar.app.google/3RpfjjBWRSd9tBPr6
+- Booking: https://swingshiftweb.com/book/ (JAT Calendar Sync, "Free 20-minute call", Mon–Fri 9–17, opens only as far as posted Sling shifts)
 - Email for now: jeanberrios53@gmail.com (a swingshiftweb.com address is being set up by Jeremy).
 - Portfolio and blog: https://cyberjean98.github.io
 

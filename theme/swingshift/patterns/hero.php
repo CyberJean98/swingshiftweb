@@ -15,7 +15,7 @@
 <p class="ssw-lede">Custom websites coded by hand in Worcester, Massachusetts, with security and accessibility checked on every page before launch. One-page sites start at $500.</p>
 <!-- /wp:paragraph --><!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://calendar.app.google/3RpfjjBWRSd9tBPr6">Book a free call</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/book/">Book a free call</a></div>
 <!-- /wp:button --><!-- wp:button {"className":"is-style-outline"} -->
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#services">See prices</a></div>
 <!-- /wp:button --></div>
