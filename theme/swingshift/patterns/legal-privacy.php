@@ -14,7 +14,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ssw-lede"} -->
 <p class="ssw-lede">Swing Shift Web collects as little as possible. This page explains what is collected, why, and your rights.</p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ssw-note"} -->
-<p class="ssw-note">Last updated December 4, 2026</p>
+<p class="ssw-note">Last updated December 5, 2026</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ssw-section ssw-legal-body","layout":{"type":"default"}} -->
@@ -45,7 +45,7 @@
 <h2 class="wp-block-heading">Service providers</h2>
 <!-- /wp:heading --><!-- wp:list -->
 <ul class="wp-block-list"><!-- wp:list-item -->
-<li><strong>Google</strong> (Calendar, Meet and Gmail) holds booked calls, hosts the video call and delivers the site's email, under Google's privacy policy.</li>
+<li><strong>Google</strong> (Calendar, Meet, Gmail and Drive) holds booked calls, hosts the video call, delivers the site's email and stores backup copies of the site, under Google's privacy policy.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li><strong>Cloudways</strong> hosts this site and <strong>Cloudflare</strong> provides its domain name service and protects it from attacks.</li>
 <!-- /wp:list-item --></ul>
@@ -54,7 +54,7 @@
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">How long we keep it</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>Booking records and emails are kept while we work together and for up to three years afterward for records, then deleted. A copy of each email the site sends is kept for 14 days to check it was delivered. Security logs are kept for 90 days, and visitor statistics for two years. Server logs are kept by the hosting providers for their standard periods.</p>
+<p>Booking records and emails are kept while we work together and for up to three years afterward for records, then deleted. A copy of each email the site sends is kept for 14 days to check it was delivered. Security logs are kept for 90 days, backup copies of the site for up to four weeks, and visitor statistics for two years. Server logs are kept by the hosting providers for their standard periods.</p>
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">Your rights</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->

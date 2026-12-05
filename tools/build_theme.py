@@ -15,7 +15,7 @@ OUT = ROOT / "theme" / "swingshift"
 BOOK = "/book/"
 EMAIL = "jeanberrios53@gmail.com"
 UPDATED = "November 30, 2026"
-VERSION = "1.0.4"
+VERSION = "1.0.5"
 
 
 # ---------------------------------------------------------------- block helpers
@@ -276,10 +276,10 @@ PRIVACY = ("Privacy policy", "Swing Shift Web collects as little as possible. Th
     ("When you book a call", [("p", "The booking page asks for your name, your email address and, if you like, a note about your project. The booking is saved on this site and added to Jean's Google Calendar with a Google Meet link, and the confirmation and reminder emails are sent from Jean's Gmail account. These details are used only to hold the call and prepare a quote.")]),
     ("When you email us", [("p", "If you email us, we receive the details you choose to share, such as your name, email address and what your business needs. We use them only to reply to you and to prepare a quote. We never sell or rent personal information.")]),
     ("Service providers", [
-        ("ul", ["<strong>Google</strong> (Calendar, Meet and Gmail) holds booked calls, hosts the video call and delivers the site's email, under Google's privacy policy.",
+        ("ul", ["<strong>Google</strong> (Calendar, Meet, Gmail and Drive) holds booked calls, hosts the video call, delivers the site's email and stores backup copies of the site, under Google's privacy policy.",
                 "<strong>Cloudways</strong> hosts this site and <strong>Cloudflare</strong> provides its domain name service and protects it from attacks."]),
         ("p", "Each keeps its own technical logs under its own privacy policy.")]),
-    ("How long we keep it", [("p", "Booking records and emails are kept while we work together and for up to three years afterward for records, then deleted. A copy of each email the site sends is kept for 14 days to check it was delivered. Security logs are kept for 90 days, and visitor statistics for two years. Server logs are kept by the hosting providers for their standard periods.")]),
+    ("How long we keep it", [("p", "Booking records and emails are kept while we work together and for up to three years afterward for records, then deleted. A copy of each email the site sends is kept for 14 days to check it was delivered. Security logs are kept for 90 days, backup copies of the site for up to four weeks, and visitor statistics for two years. Server logs are kept by the hosting providers for their standard periods.")]),
     ("Your rights", [("p", f"Wherever you live, you can ask to see, correct or delete the personal information we hold about you. Visitors in the EU and UK have these rights under the GDPR, and California residents under the CCPA. Email {MAIL} and we will answer within 30 days.")]),
     ("Children", [("p", "This site is not aimed at children under 13, and we do not knowingly collect their information.")]),
     ("Changes", [("p", "If this policy changes, the new version will be posted here with a new date.")]),
@@ -816,7 +816,7 @@ def build():
         "steps": ("How it works", "Four steps beside a picture of the design system.", steps(), True),
         "about": ("About Jean", "Credits list beside the brand mark.", about(), True),
         "footer": ("Footer and booking call", "Closing call to book, what to have ready, logo and legal links.", footer(), False),
-        "legal-privacy": ("Privacy policy", "Privacy policy text.", legal_body(*PRIVACY, updated="December 4, 2026"), False),
+        "legal-privacy": ("Privacy policy", "Privacy policy text.", legal_body(*PRIVACY, updated="December 5, 2026"), False),
         "legal-terms": ("Terms of service", "Terms of service text.", legal_body(*TERMS), False),
         "legal-accessibility": ("Accessibility statement", "Accessibility statement text.", legal_body(*A11Y), False),
     }
