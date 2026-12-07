@@ -15,7 +15,7 @@ OUT = ROOT / "theme" / "swingshift"
 BOOK = "/book/"
 EMAIL = "jeanberrios53@gmail.com"
 UPDATED = "November 30, 2026"
-VERSION = "1.0.5"
+VERSION = "1.0.6"
 
 
 # ---------------------------------------------------------------- block helpers
@@ -210,6 +210,7 @@ def steps():
             ], "ssw-steps"),
             image(uri("assets/work/design-system-colors.webp"), "The color page of the Swing Shift Web design system: midnight, sleeve, verdigris and brass swatches with their contrast ratios", "ssw-steps-art"),
         ], "ssw-split"),
+        buttons(button("Book a free call", BOOK), c="ssw-steps-cta"),
     ])], "ssw-section", "section", "steps")
 
 
@@ -534,6 +535,23 @@ JS = r"""/* Swing Shift Web: the one moving statement. Each word turns from half
   window.addEventListener('resize', onScroll);
   update();
 })();
+/* Underline the menu link of the section on screen as the page scrolls. */
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var links = Array.prototype.slice.call(document.querySelectorAll('.ssw-nav a[href*="#"]'));
+  var byId = {};
+  links.forEach(function (a) { var id = a.getAttribute('href').split('#')[1]; if (id && document.getElementById(id)) byId[id] = a; });
+  var ids = Object.keys(byId);
+  if (!ids.length) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      var a = byId[e.target.id];
+      if (e.isIntersecting) { links.forEach(function (l) { l.removeAttribute('aria-current'); }); a.setAttribute('aria-current', 'true'); }
+      else if (a.getAttribute('aria-current') === 'true') a.removeAttribute('aria-current');
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  ids.forEach(function (id) { io.observe(document.getElementById(id)); });
+})();
 """
 
 CSS = r"""/* Most tokens live in theme.json (mirrored from design-system/tokens.css). This file holds the layout and
@@ -691,6 +709,8 @@ header.wp-block-template-part { position: sticky; top: var(--ssw-admin); z-index
 .ssw-step p:last-child { color: var(--wp--preset--color--ink-2); }
 .ssw-steps-art { margin: 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--ssw-rule); }
 .ssw-steps-art img { width: 100%; display: block; }
+.ssw-steps-cta { margin-top: var(--wp--preset--spacing--60, 3rem); }
+.ssw-nav .wp-block-navigation-item__content[aria-current="true"] { color: #fff; text-decoration: underline; text-decoration-color: var(--wp--preset--color--brass); text-decoration-thickness: 2px; text-underline-offset: 6px; }
 
 .ssw-about { background: var(--wp--preset--color--sleeve-2); }
 .ssw-about-text { display: grid; gap: 1.5rem; align-content: start; }

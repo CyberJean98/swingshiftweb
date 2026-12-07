@@ -52,6 +52,10 @@
 <!-- /wp:group --><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ssw-steps-art"} -->
 <figure class="wp-block-image size-full ssw-steps-art"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/work/design-system-colors.webp' ) ); ?>" alt="The color page of the Swing Shift Web design system: midnight, sleeve, verdigris and brass swatches with their contrast ratios"/></figure>
 <!-- /wp:image --></div>
-<!-- /wp:group --></div>
+<!-- /wp:group --><!-- wp:buttons {"className":"ssw-steps-cta"} -->
+<div class="wp-block-buttons ssw-steps-cta"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/book/">Book a free call</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

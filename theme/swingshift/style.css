@@ -7,7 +7,7 @@ Description: Block theme for Swing Shift Web, a web design studio in Worcester, 
 Requires at least: 6.6
 Tested up to: 6.8
 Requires PHP: 7.4
-Version: 1.0.5
+Version: 1.0.6
 License: GNU General Public License v2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: swingshift
@@ -169,6 +169,8 @@ header.wp-block-template-part { position: sticky; top: var(--ssw-admin); z-index
 .ssw-step p:last-child { color: var(--wp--preset--color--ink-2); }
 .ssw-steps-art { margin: 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--ssw-rule); }
 .ssw-steps-art img { width: 100%; display: block; }
+.ssw-steps-cta { margin-top: var(--wp--preset--spacing--60, 3rem); }
+.ssw-nav .wp-block-navigation-item__content[aria-current="true"] { color: #fff; text-decoration: underline; text-decoration-color: var(--wp--preset--color--brass); text-decoration-thickness: 2px; text-underline-offset: 6px; }
 
 .ssw-about { background: var(--wp--preset--color--sleeve-2); }
 .ssw-about-text { display: grid; gap: 1.5rem; align-content: start; }

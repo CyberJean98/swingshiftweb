@@ -160,7 +160,8 @@
           <li><span class="steps__no num">3</span><h3>Approve the website design</h3><p>You sign off on the colors and type, set out like this, and on a working draft.</p></li>
           <li><span class="steps__no num">4</span><h3>Launch the website on your domain</h3><p>The site runs on your domain and hosting, and you own all of it.</p></li>
         </ol>
-        <div class="steps-visual"><img src="assets/work/design-system-colors.webp" srcset="assets/work/design-system-colors-640.webp 640w, assets/work/design-system-colors.webp 1280w" sizes="(max-width: 639px) 620px, (max-width: 860px) 92vw, 45vw" width="1280" height="1100" alt="The color page of the Swing Shift Web design system: midnight, sleeve, verdigris and brass swatches with their contrast ratios" loading="lazy"></div>
+        <div class="btn-row steps-cta"><a class="btn btn-primary" href="https://swingshiftweb.com/book/">Book a free call</a></div>
+        <div class="steps-visual"><img src="assets/work/design-system-colors.webp" srcset="assets/work/design-system-colors-640.webp 640w, assets/work/design-system-colors.webp 1280w" sizes="(max-width: 639px) 620px, (max-width: 860px) 92vw, 45vw" width="1280" height="930" alt="The color page of the Swing Shift Web design system: midnight, sleeve, verdigris and brass swatches with their contrast ratios" loading="lazy"></div>
       </div>
     </div>
   </section>
@@ -219,6 +220,23 @@
     </div>
   </div>
 </footer>
+<script>
+/* Underline the menu link of the section on screen as the page scrolls. */
+(() => {
+  const links = [...document.querySelectorAll('.site-nav nav a[href^="#"]')];
+  if (!links.length || !('IntersectionObserver' in window)) return;
+  const byId = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      const a = byId.get(e.target.id);
+      if (!a) continue;
+      if (e.isIntersecting) { links.forEach(l => l.removeAttribute('aria-current')); a.setAttribute('aria-current', 'true'); }
+      else if (a.hasAttribute('aria-current')) a.removeAttribute('aria-current');
+    }
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  byId.forEach((a, id) => { const s = document.getElementById(id); if (s) io.observe(s); });
+})();
+</script>
 <script type="module" src="assets/kit/system.js"></script>
 <script type="module" src="assets/kit/motion.js"></script>
 </body>
