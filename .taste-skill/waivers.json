@@ -1,1 +1,4 @@
-[{ "check": "no-visual", "target": "section#about", "reason": "Jean chose not to show a photo of himself for now; the brand mark stands in, and it covers more than a quarter of the section at desktop. At 390 the credits list makes the section long." }]
+[
+ { "check": "no-visual", "target": "section#about", "reason": "Jean chose not to show a photo of himself for now; the brand mark stands in, and it covers more than a quarter of the section at desktop. At 390 the credits list makes the section long." },
+ { "check": "no-visual", "target": "section#steps", "reason": "On phones the design-system picture already runs at full width, uncropped; making it taller means cropping its colour names mid-word. The four steps are text by nature." }
+]

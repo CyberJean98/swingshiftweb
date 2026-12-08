@@ -35,6 +35,7 @@
   --ink: var(--midnight);
   --ink-2: #3f4757;           /* secondary text: 8.0:1 on sleeve, 7.2:1 on sleeve-2; also field borders */
   --on-midnight: #efeee9;
+  --white: #ffffff;           /* text on the accent; hover text on midnight */
   --on-midnight-2: #b9bfcc;   /* secondary text on midnight, 8.5:1 */
   --rule: rgb(27 35 51 / 0.16);
   --rule-strong: rgb(27 35 51 / 0.32);

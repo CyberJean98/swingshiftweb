@@ -15,7 +15,7 @@ OUT = ROOT / "theme" / "swingshift"
 BOOK = "/book/"
 EMAIL = "jeanberrios53@gmail.com"
 UPDATED = "November 30, 2026"
-VERSION = "1.0.6"
+VERSION = "1.0.7"
 
 
 # ---------------------------------------------------------------- block helpers
@@ -572,7 +572,7 @@ body.admin-bar { --ssw-admin: 32px; }
 @media (max-width: 782px) { body.admin-bar { --ssw-admin: 46px; } }
 
 body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-::selection { background: var(--wp--preset--color--verdigris); color: #fff; }
+::selection { background: var(--wp--preset--color--verdigris); color: var(--wp--preset--color--white); }
 h1, h2, h3, h4 { text-wrap: balance; margin: 0; }
 p { text-wrap: pretty; }
 a { text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
@@ -608,7 +608,7 @@ header.wp-block-template-part { position: sticky; top: var(--ssw-admin); z-index
 .ssw-logo img { height: 40px; width: auto; }
 .ssw-nav { margin-left: auto; }
 .ssw-nav .wp-block-navigation-item__content { color: var(--wp--preset--color--sleeve); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
-.ssw-nav .wp-block-navigation-item__content:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--wp--preset--color--brass); }
+.ssw-nav .wp-block-navigation-item__content:hover { color: var(--wp--preset--color--white); text-decoration: underline; text-decoration-color: var(--wp--preset--color--brass); }
 .ssw-nav .wp-block-navigation__responsive-container-open, .ssw-nav .wp-block-navigation__responsive-container-close { color: var(--wp--preset--color--sleeve); min-width: 44px; min-height: 44px; justify-content: center; }
 .ssw-nav .wp-block-navigation__responsive-container.is-menu-open { padding: 1.5rem var(--ssw-gutter); }
 .ssw-nav .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content { font-size: 1.5rem; font-family: var(--wp--preset--font-family--serif); }
@@ -710,7 +710,7 @@ header.wp-block-template-part { position: sticky; top: var(--ssw-admin); z-index
 .ssw-steps-art { margin: 0; border-radius: 12px; overflow: hidden; border: 1px solid var(--ssw-rule); }
 .ssw-steps-art img { width: 100%; display: block; }
 .ssw-steps-cta { margin-top: var(--wp--preset--spacing--60, 3rem); }
-.ssw-nav .wp-block-navigation-item__content[aria-current="true"] { color: #fff; text-decoration: underline; text-decoration-color: var(--wp--preset--color--brass); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.ssw-nav .wp-block-navigation-item__content[aria-current="true"] { color: var(--wp--preset--color--white); text-decoration: underline; text-decoration-color: var(--wp--preset--color--brass); text-decoration-thickness: 2px; text-underline-offset: 6px; }
 
 .ssw-about { background: var(--wp--preset--color--sleeve-2); }
 .ssw-about-text { display: grid; gap: 1.5rem; align-content: start; }
@@ -725,7 +725,7 @@ header.wp-block-template-part { position: sticky; top: var(--ssw-admin); z-index
 /* Closing call and footer */
 .ssw-closing { background: var(--wp--preset--color--midnight); color: var(--wp--preset--color--sleeve); padding-block: 4.5rem 2rem; }
 .ssw-closing a { color: var(--wp--preset--color--sleeve); text-decoration-color: var(--wp--preset--color--brass); }
-.ssw-closing a:hover { color: #fff; }
+.ssw-closing a:hover { color: var(--wp--preset--color--white); }
 .ssw-closing .ssw-lede, .ssw-footer-note { color: var(--wp--preset--color--on-midnight-2); }
 .ssw-closing-cta { display: grid; gap: 1.5rem; align-content: start; }
 .ssw-closing-cta > * { margin: 0; }
