@@ -60,3 +60,12 @@ function swingshift_preload_fonts() {
 	}
 }
 add_action( 'wp_head', 'swingshift_preload_fonts', 1 );
+
+/* One studio, no blog: author pages (and their feeds) would only reveal login names. Send them home. */
+function swingshift_no_author_pages() {
+	if ( is_author() ) {
+		wp_safe_redirect( home_url( '/' ), 301 );
+		exit;
+	}
+}
+add_action( 'template_redirect', 'swingshift_no_author_pages' );

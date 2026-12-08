@@ -15,7 +15,7 @@ OUT = ROOT / "theme" / "swingshift"
 BOOK = "/book/"
 EMAIL = "jeanberrios53@gmail.com"
 UPDATED = "November 30, 2026"
-VERSION = "1.0.7"
+VERSION = "1.0.8"
 
 
 # ---------------------------------------------------------------- block helpers
@@ -488,6 +488,15 @@ function swingshift_preload_fonts() {
 	}
 }
 add_action( 'wp_head', 'swingshift_preload_fonts', 1 );
+
+/* One studio, no blog: author pages (and their feeds) would only reveal login names. Send them home. */
+function swingshift_no_author_pages() {
+	if ( is_author() ) {
+		wp_safe_redirect( home_url( '/' ), 301 );
+		exit;
+	}
+}
+add_action( 'template_redirect', 'swingshift_no_author_pages' );
 """
 
 JS = r"""/* Swing Shift Web: the one moving statement. Each word turns from half ink to ink as the statement
