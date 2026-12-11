@@ -46,7 +46,7 @@
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">Contact</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>Questions about these terms: <a href="mailto:jeanberrios53@gmail.com">jeanberrios53@gmail.com</a>.</p>
+<p>Questions about these terms: <a href="mailto:jean@swingshiftweb.com">jean@swingshiftweb.com</a>.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

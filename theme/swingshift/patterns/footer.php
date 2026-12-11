@@ -21,7 +21,7 @@
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/book/">Book a free call</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --><!-- wp:paragraph {"className":"ssw-mail"} -->
-<p class="ssw-mail"><a href="mailto:jeanberrios53@gmail.com">Email Jean instead</a></p>
+<p class="ssw-mail"><a href="mailto:jean@swingshiftweb.com">Email Jean instead</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ssw-ready","layout":{"type":"default"}} -->

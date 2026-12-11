@@ -13,9 +13,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "theme" / "swingshift"
 BOOK = "/book/"
-EMAIL = "jeanberrios53@gmail.com"
+EMAIL = "jean@swingshiftweb.com"
 UPDATED = "November 30, 2026"
-VERSION = "1.0.8"
+VERSION = "1.0.9"
 
 
 # ---------------------------------------------------------------- block helpers

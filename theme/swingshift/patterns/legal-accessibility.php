@@ -46,7 +46,7 @@
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">Feedback</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>If something on this site is hard to use, email <a href="mailto:jeanberrios53@gmail.com">jeanberrios53@gmail.com</a>. We will reply within 5 business days and fix what we can.</p>
+<p>If something on this site is hard to use, email <a href="mailto:jean@swingshiftweb.com">jean@swingshiftweb.com</a>. We will reply within 5 business days and fix what we can.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

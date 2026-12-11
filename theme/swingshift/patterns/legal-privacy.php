@@ -22,7 +22,7 @@
 <div class="wp-block-group ssw-prose"><!-- wp:heading -->
 <h2 class="wp-block-heading">Who we are</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>Swing Shift Web is a web design studio run by Jean Berrios-Marquez in Worcester, Massachusetts. Contact: <a href="mailto:jeanberrios53@gmail.com">jeanberrios53@gmail.com</a>.</p>
+<p>Swing Shift Web is a web design studio run by Jean Berrios-Marquez in Worcester, Massachusetts. Contact: <a href="mailto:jean@swingshiftweb.com">jean@swingshiftweb.com</a>.</p>
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">What this site collects</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
@@ -58,7 +58,7 @@
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">Your rights</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->
-<p>Wherever you live, you can ask to see, correct or delete the personal information we hold about you. Visitors in the EU and UK have these rights under the GDPR, and California residents under the CCPA. Email <a href="mailto:jeanberrios53@gmail.com">jeanberrios53@gmail.com</a> and we will answer within 30 days.</p>
+<p>Wherever you live, you can ask to see, correct or delete the personal information we hold about you. Visitors in the EU and UK have these rights under the GDPR, and California residents under the CCPA. Email <a href="mailto:jean@swingshiftweb.com">jean@swingshiftweb.com</a> and we will answer within 30 days.</p>
 <!-- /wp:paragraph --><!-- wp:heading -->
 <h2 class="wp-block-heading">Children</h2>
 <!-- /wp:heading --><!-- wp:paragraph -->

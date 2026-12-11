@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 UPDATED = "November 29, 2026"
-EMAIL = "jeanberrios53@gmail.com"
+EMAIL = "jean@swingshiftweb.com"
 
 
 def page(title, desc, body, depth, current=""):
